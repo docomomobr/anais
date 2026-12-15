@@ -56,6 +56,12 @@ jobs:
         working-directory: site
         run: hugo --gc --minify
 
+      # Barra o deploy se voltar algum defeito de SEO corrigido em 15/12/2026:
+      # palavras-chave PT trocadas pelas EN, links de termo/autor quebrados,
+      # páginas de palavra-chave sem noindex ou no sitemap, home sem h1/alt.
+      - name: Check SEO regressions
+        run: python3 scripts/check_site_seo.py
+
       - name: Build Pagefind search index
         run: npx pagefind --site site/public
 
