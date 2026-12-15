@@ -1433,3 +1433,11 @@ Teste: no build atual passa (2.468 artigos conferidos; 3.104 páginas; 7.595 ter
 ### 2026-12-15 — Texto da home aprovado
 
 O Danilo revisou o parágrafo de apresentação da home (patch 3, em `site/layouts/index.html`) e o aprovou sem alteração. O pedido de indexação feito hoje no GSC já usou a versão final.
+
+### 2026-12-15 — Números do acervo numa fonte só; dataset v1.2.1 no Zenodo
+
+Os números escritos à mão divergiam do banco: `/editorial` (2.713 autores, ORCID 57%, períodos errados em 5 âmbitos), `.zenodo.json` e dataset publicado v1.2 (3.100 artigos, 1.774 nacionais, 2.714 autores, 57%), `README.md` (45 seminários, ~2.700 artigos). Real (banco, 47 seminários de `SEMINARS`): 3.104 artigos, 2.702 autores, 1.258 com ORCID (47%; a queda desde os 57% da v1.2 é a auditoria de 15/07, que removeu 265 ORCIDs de terceiros). Os períodos do banco concordam com o ano no título de cada seminário; os da `/editorial` estavam errados (ex.: Sul 2008–2022 para seminários de 2006 a 2025).
+
+Novo `scripts/numeros_acervo.py` como fonte única: `--data` grava `site/data/acervo.json` (gitignored), lido pelo shortcode `acervo` na `/editorial` (frase, tabela e % de ORCID); o CI roda `--data` antes do build e `--check`, que só avisa (`::warning::`) se `.zenodo.json` ou `README.md` defasarem. `--write` reescreve os dois. Sem o JSON, o build falha com mensagem (testado). Procedimento de seminário novo atualizado em `pipeline_producao.md` (3.2.1), no runner de produção e em `zenodo_dataset.md`.
+
+Commits `f3bd6a02d` e `3b0f74fa2`; CI passou (números gerados, `.zenodo.json` e `README.md` em dia, checagem de SEO ok). `/editorial` conferida no ar. Release `v1.2.1` (versão de correção, pela regra do `zenodo_dataset.md`), publicada pelo Zenodo como 10.5281/zenodo.25224786, com a descrição nova conferida pela API; creators e comunidades iguais aos da v1.2.
