@@ -10,6 +10,12 @@
 {{ end }}
 
 {{ define "main" }}
+{{ $artigos := where .Site.RegularPages "Type" "artigo" }}
+{{ $eventos := where .Site.Pages "Type" "evento" }}
+<section class="home-intro">
+  <h1>Anais dos Seminários Docomomo Brasil</h1>
+  <p>Acervo em acesso aberto dos trabalhos apresentados nos seminários do Docomomo Brasil, dedicados à documentação e à preservação da arquitetura, do urbanismo e do paisagismo modernos. Reúne {{ lang.FormatNumberCustom 0 (len $artigos) "- , ." }} trabalhos de {{ len $eventos }} seminários nacionais, regionais e internacionais, realizados desde 1995. Cada trabalho tem página própria, com resumo, referências e PDF, quando disponíveis.</p>
+</section>
 <div class="ambito-list">
   {{ range sort .Site.Sections "Weight" }}
   {{ $ambito := .Params.ambito }}
@@ -30,7 +36,7 @@
           {{ $cover := .Resources.GetMatch "*.png" }}
           {{ if $cover }}
           <a href="{{ .RelPermalink }}" class="thumb-item" title="{{ .Title }}">
-            <img src="{{ $cover.RelPermalink }}" alt="" class="thumb-img">
+            <img src="{{ $cover.RelPermalink }}" alt="Capa dos anais: {{ .Title }}" class="thumb-img">
             {{ $slug := .Params.slug | default .File.ContentBaseName }}
             {{ $numStr := slicestr $slug (sub (len $slug) 2) }}
             {{ $num := int (strings.TrimLeft "0" $numStr) }}
@@ -49,7 +55,7 @@
             {{ $cover := .Resources.GetMatch "*.png" }}
             {{ if $cover }}
             <a href="{{ .RelPermalink }}" class="thumb-item" title="{{ .Title }}">
-              <img src="{{ $cover.RelPermalink }}" alt="" class="thumb-img">
+              <img src="{{ $cover.RelPermalink }}" alt="Capa dos anais: {{ .Title }}" class="thumb-img">
               {{ $slug := .Params.slug | default .File.ContentBaseName }}
               {{ $numStr := slicestr $slug (sub (len $slug) 2) }}
               {{ $num := int (strings.TrimLeft "0" $numStr) }}
@@ -76,7 +82,7 @@
               {{ $cover := .Resources.GetMatch "*.png" }}
               {{ if $cover }}
               <a href="{{ .RelPermalink }}" class="thumb-item" title="{{ .Title }}">
-                <img src="{{ $cover.RelPermalink }}" alt="" class="thumb-img">
+                <img src="{{ $cover.RelPermalink }}" alt="Capa dos anais: {{ .Title }}" class="thumb-img">
                 {{ $slug := .Params.slug | default .File.ContentBaseName }}
                 {{ $numStr := slicestr $slug (sub (len $slug) 2) }}
                 {{ $num := int (strings.TrimLeft "0" $numStr) }}
@@ -96,7 +102,7 @@
           {{ $cover := .Resources.GetMatch "*.png" }}
           {{ if $cover }}
           <a href="{{ .RelPermalink }}" class="thumb-item" title="{{ .Title }}">
-            <img src="{{ $cover.RelPermalink }}" alt="" class="thumb-img">
+            <img src="{{ $cover.RelPermalink }}" alt="Capa dos anais: {{ .Title }}" class="thumb-img">
             {{ $slug := .Params.slug | default .File.ContentBaseName }}
             {{ $numStr := slicestr $slug (sub (len $slug) 2) }}
             {{ $num := int (strings.TrimLeft "0" $numStr) }}
