@@ -1429,3 +1429,7 @@ Para os defeitos não voltarem com seminário novo: os patches 1–3 já estão 
 - a home estiver sem `h1` ou com imagem sem `alt`.
 
 Teste: no build atual passa (2.468 artigos conferidos; 3.104 páginas; 7.595 termos); no build de `badaf7b01` falha nos quatro itens (1.632 artigos com lista errada, 2.854 destinos inexistentes, 8.980 termos sem `noindex`, 9.012 no sitemap, home sem `h1` e 47 imagens sem `alt`). No CI (commit `60a14dc1a`) passou nos quatro, em menos de 1 s.
+
+### 2026-12-15 — Texto da home aprovado
+
+O Danilo revisou o parágrafo de apresentação da home (patch 3, em `site/layouts/index.html`) e o aprovou sem alteração. O pedido de indexação feito hoje no GSC já usou a versão final.

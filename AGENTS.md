@@ -163,7 +163,7 @@ Regras completas em [`docs/regras_dados.md`](docs/regras_dados.md).
 - [ ] DNS: CNAME `livros.docomomobrasil.com` (pendente criação no provedor)
 - [ ] SEO/indexação: JSON-LD `ScholarlyArticle` e metas `citation_*` JÁ existem em todas as páginas de
   artigo — não recriar. Patches 1–3 de 15/12/2026 (palavras-chave PT e links internos; `noindex` +
-  sitemap; página inicial) NO AR desde 15/12. Pendente: texto da home (rascunho, Danilo revisa) e
+  sitemap; página inicial) NO AR desde 15/12; texto da home aprovado pelo Danilo. Pendente:
   patch 4 (texto integral sdnne10, NÃO aplicar até a leitura; guardado em
   `revisao/sdnne10-texto-integral/`). Estado em `handoff.md`; registro em
   `docs/devlog.md` (2026-12-15).
