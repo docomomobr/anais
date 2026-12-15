@@ -1322,3 +1322,62 @@ Ficha 1003 (Ana Carolina Buim Azevedo Marques, sdsp07-042/sdsp08-021/sdbr16-m08)
 ### 2026-10-16 — Fusão das fichas de Ana Carolina Buim Azevedo Marques
 
 Usuário confirmou: fichas 1003 ("Ana Carolina Buim Azevedo Marques") e 3824 ("Ana Carolina Buim", sdbr16-262) são a mesma pessoa. Fusão via merge_authors (3824→1003, grafia longa mantida, variante registrada, backup anais.db.backup_merge_buim); ficha única com 4 trabalhos (sdsp07-042, sdsp08-021, sdbr16-m08, sdbr16-262). Site regenerado (sdbr16) e Zenodo sincronizado: fixed 1/1 (19434692, creators com nome longo + ORCID 0009-0003-5500-6581). Página antiga /autores/buim-ana-carolina/ passa a 404 (padrão das fusões de julho).
+
+### 2026-12-15 — SEO: handoff de 12/12 corrigido; palavras-chave PT sobrescritas, 7.408 links internos quebrados e home sem texto (patches prontos, NÃO aplicados)
+
+Sessão no claude.ai, sobre o clone público (commit `badaf7b01`) e o Dropbox. Build local com Hugo 0.123.7 reproduz o ar: 14.874 URLs no sitemap. Sem acesso ao GSC: os números de indexação mais recentes continuam sendo os de 07/10.
+
+**Correção do handoff de 12/12:** ele mandava criar JSON-LD `ScholarlyArticle` e metas `citation_*`. Ambos JÁ existem em todas as 3.104 páginas de artigo (`partials/jsonld.html`, `partials/head-meta.html`; JSON-LD válido em 3.104/3.104). Só a home não tem, e é a home que aquela verificação cita.
+
+**Hipótese Zenodo (Danilo, 15/12):** suspeita principal = prevalência do Zenodo, com a ressalva dele de que isso não explica a home fora do índice. A ressalva procede: a home não tem cópia no Zenodo. Leitura resultante:
+- Zenodo explica QUEM VENCE na busca por um artigo (cópia com texto completo em domínio forte).
+- A home "rastreada, não indexada" (última verificação: 05/08) pede causa própria ou de domínio. Não há prova de causa única.
+- A verificar no GSC: inspecionar a home e ler "Canônica selecionada pelo Google". Em 09/10 o 1º orgânico era `publicacoes.../anais`, que faz 301 para a home; o Google pode estar mantendo a URL antiga como representante das duas. Se for isso, o caso da home é de consolidação do 301, não de qualidade.
+
+**Defeito 1 — palavras-chave em português sobrescritas.** `db2hugo.py` gravava `keywords:` duas vezes no front matter (lista PT e taxonomia EN); a segunda vence. Em 1.658 artigos a seção "Palavras-chave", `citation_keywords`, `DC.subject`, `article:tag` e o JSON-LD saíam em inglês. Nos artigos só com PT, os termos PT caíam na taxonomia `/keywords/`: ~1.390 páginas espúrias, muitas duplicando `/palavras-chave/` (provável parte das 1.155 "Cópia, canônica diferente" de maio).
+
+**Defeito 2 — links internos quebrados.** `artigo/single.html` apontava keywords EN e ES para `/palavras-chave/`. Resultado: 7.408 links para 2.854 endereços inexistentes, em 1.625 páginas de artigo. Pode explicar parte dos 404 do GSC, atribuídos até aqui só a slugs antigos ou a URLs do OJS.
+
+**Defeito 3 — home sem conteúdo textual.** Sem `h1`, sem nenhuma frase de apresentação, capas com `alt=""`; o texto visível se reduz a menu e "1 (1995) 2 (1997)…".
+
+**Patches (4, independentes do banco; aplicam em sequência sobre `badaf7b01`):**
+
+| Medida (build completo) | Antes | Depois |
+|---|---:|---:|
+| Artigos com a lista PT errada | 1.658 | 0 |
+| Links internos quebrados | 7.408 | 0 |
+| URLs no sitemap | 14.874 | 5.862 |
+| Páginas de palavra-chave com `noindex` | 0 | 7.595 |
+
+1. `1-palavras-chave-e-links` — chave `keywords_pt`; links pela URL real do termo (partial `termo-url.html`).
+2. `2-noindex-e-sitemap` — `noindex, follow` nas páginas de palavra-chave e retirada do sitemap; autores permanecem. Implementa a proposta de 07/10, ainda sujeita à decisão do Danilo. Não bloquear no robots.txt: o Google precisa ler a página para ver o `noindex`.
+3. `3-pagina-inicial` — `h1`, parágrafo de apresentação (RASCUNHO, revisar o texto) e `alt` nas capas.
+4. `4-texto-integral-sdnne10` — texto integral em `<details>` a partir de `fulltext/{seminario}/{id}.md`; a pasta é o gate. Entram 37 dos 85 textos do piloto, os sem alerta na triagem automática. FALTA leitura humana. Os outros 48 têm alerta (nota sem texto, parágrafo cortado, resumo EN/ES no corpo etc.); sdnne10-004 saiu com 44 palavras.
+
+**Revisão da tese de maio ("não é falta de fulltext"):** o argumento era que o Zenodo indexa sem fulltext no HTML. Ele tem autoridade de domínio para isso; este site não. Segue como hipótese, e o patch 4 serve de teste: comparar a indexação dos 37 com a dos outros 48 do mesmo seminário.
+
+**Ressalvas:** nada garante reindexação. ~1.390 URLs espúrias de `/keywords/` passam a 404 após o patch 1 (esperado). Todo `lastmod` do sitemap é a data do deploy, e o Google só usa o campo se ele for fiel; fica em aberto. O item "SEO/indexação" do CLAUDE.md, que repetia o erro do handoff, foi corrigido na mesma sessão.
+
+### 2026-12-15 — SEO: patches 1, 2 e 3 aplicados e publicados (patch 4 retido)
+
+A pasta do Dropbox não é repositório git (sem `.git`) e não havia clone de `docomomobr/anais` na máquina. Por decisão do Danilo, o trabalho foi feito num clone à parte (`/tmp/anais-seo`), com `origin/main` em `badaf7b01`, a mesma base dos patches. Os arquivos tocados eram idênticos no Dropbox e no repositório.
+
+Commits, um por patch, sobre `badaf7b01`:
+- `122f0d3d7` — patch 1: palavras-chave PT (`keywords_pt`) e links de termos pela URL real (partial `termo-url.html`).
+- `fcc35937e` — patch 2: `noindex, follow` nas páginas de palavra-chave e retirada do sitemap. Aprovado pelo Danilo em 15/12.
+- `2664b3741` — patch 3: `h1`, parágrafo de apresentação e `alt` nas capas. O parágrafo foi publicado como rascunho; o Danilo ainda revisa o texto.
+
+Build local (Hugo 0.123.7, mesmos passos do CI), antes do push:
+- sitemap: 5.862 URLs; das páginas de palavra-chave, só as três listagens gerais (`/palavras-chave/`, `/keywords/`, `/palabras-clave/`).
+- 7.595 páginas de termo com `noindex, follow`; nenhuma página de artigo ou autor com `noindex` (fora os aliases de redirecionamento, que o Hugo já gera assim).
+- 0 links de termo ou autor quebrados nas 3.104 páginas de artigo.
+- 2.468 artigos com palavras-chave PT no banco: todos com `citation_keywords` em PT, nenhum em EN.
+
+Deploy pelo CI (run 49471067512) concluído com sucesso. Conferido no ar: sitemap com 5.862 URLs; `/keywords/modern-heritage/` com `noindex, follow`; home com `h1` e sem `alt` vazio; `sdbr12-022` com palavras-chave em português; robots.txt não bloqueia as páginas de termo.
+
+Cópia do Dropbox: os patches 1–3 foram aplicados também nela, e os oito arquivos ficaram idênticos aos do repositório. `tmp/` e `handoff.md` não são versionados.
+
+Observações:
+- `site/public/` e `site/content/` são versionados no repositório, mas o deploy não os usa (o CI regenera e constrói do zero). Um build local sobrescreve os dois; antes de commitar, restaurar com `git checkout -- site/public site/content` e `git clean -fd` nessas pastas.
+- O CI avisa que `actions/checkout@v4` e `actions/upload-artifact@v4` usam Node.js 20, já obsoleto. Não tratado.
+- Patch 4 (texto integral sdnne10) continua retido, à espera da leitura humana dos 37 textos.
