@@ -1441,3 +1441,19 @@ Os números escritos à mão divergiam do banco: `/editorial` (2.713 autores, OR
 Novo `scripts/numeros_acervo.py` como fonte única: `--data` grava `site/data/acervo.json` (gitignored), lido pelo shortcode `acervo` na `/editorial` (frase, tabela e % de ORCID); o CI roda `--data` antes do build e `--check`, que só avisa (`::warning::`) se `.zenodo.json` ou `README.md` defasarem. `--write` reescreve os dois. Sem o JSON, o build falha com mensagem (testado). Procedimento de seminário novo atualizado em `pipeline_producao.md` (3.2.1), no runner de produção e em `zenodo_dataset.md`.
 
 Commits `f3bd6a02d` e `3b0f74fa2`; CI passou (números gerados, `.zenodo.json` e `README.md` em dia, checagem de SEO ok). `/editorial` conferida no ar. Release `v1.2.1` (versão de correção, pela regra do `zenodo_dataset.md`), publicada pelo Zenodo como 10.5281/zenodo.25224786, com a descrição nova conferida pela API; creators e comunidades iguais aos da v1.2.
+
+### 2026-12-15 — Segundo diagnóstico de SEO, sem contexto (outro modelo), comparado ao desta sessão
+
+Pedido a outro modelo, aberto em pasta neutra (`/tmp/seo-cego`, sem `AGENTS.md`), com o site, o código e o GSC, e proibição de ler a documentação do repositório. Relatório em `tmp/seo-diagnostico-cego-261215.md` (não versionado).
+
+O que acrescentou:
+- **Links externos (GSC → Links):** 3, todos de `docomomobrasil.com`. Sustenta autoridade baixa como causa de fundo dos regionais e do sdbr16, que não são rastreados com prioridade.
+- **Páginas de autor:** 2.701, indexáveis e no sitemap, só com a lista de artigos; 20% da amostra de "Detectada, mas não indexada". Propõe `noindex` ou enriquecê-las. Reabre a decisão de outubro de manter autores indexáveis.
+- **HTTPS não forçado:** conferido nesta sessão. `http://anais...` responde 200 sem redirecionar e o GitHub Pages está com `https_enforced: false`. O canonical em `https` atenua.
+- **Backlinks:** links persistentes a partir de `docomomobrasil.com` (menu, rodapé, páginas dos seminários) e de terceiros (universidades, ANPARQ, IAB, CAU, Wikipédia, DOAJ).
+
+O que não se sustenta: "tráfego orgânico nulo" (1 clique, 55 impressões, só `site:`). O Desempenho da propriedade `anais` só conta URLs `anais...`; os artigos nacionais aparecem no Google no endereço antigo `publicacoes.../anais/article/view/N` (3 de 3 títulos buscados nesta sessão), e esses cliques entram na propriedade do domínio antigo, não acessível pela conta Tesouraria. O outro modelo não buscou títulos.
+
+Coincidências: artigo com pouco conteúdo próprio (texto completo só no Zenodo), páginas de palavra-chave ralas, `lastmod` uniforme, queda contínua da indexação. Menores: `www.anais` sem DNS (irrelevante); 4 páginas com "canônica diferente", não investigadas (a `sdbr08-156` declara a canônica certa).
+
+Pendente de decisão do Danilo: ligar o "Enforce HTTPS"; destino das páginas de autor; campanha de links a partir de `docomomobrasil.com`.
