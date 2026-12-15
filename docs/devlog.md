@@ -1457,3 +1457,10 @@ O que não se sustenta: "tráfego orgânico nulo" (1 clique, 55 impressões, só
 Coincidências: artigo com pouco conteúdo próprio (texto completo só no Zenodo), páginas de palavra-chave ralas, `lastmod` uniforme, queda contínua da indexação. Menores: `www.anais` sem DNS (irrelevante); 4 páginas com "canônica diferente", não investigadas (a `sdbr08-156` declara a canônica certa).
 
 Pendente de decisão do Danilo: ligar o "Enforce HTTPS"; destino das páginas de autor; campanha de links a partir de `docomomobrasil.com`.
+
+### 2026-12-15 — Limpeza técnica de SEO (bloco 1): HTTPS, dados de evento, canônicas
+
+- **Enforce HTTPS:** não aplicado. `PUT repos/docomomobr/anais/pages` voltou 404: a conta `danilomm` tem `push`, não `admin`, e as configurações do Pages exigem administrador. Fica com o Danilo: Settings → Pages → "Enforce HTTPS", com conta administradora (`docomomobr`), ou dar `admin` à `danilomm`. Hoje `http://` responde 200 sem redirecionar.
+- **GSC "Novos problemas de Dados estruturados de: Eventos"** (3 mensagens, a 1ª em 16/06): nada a corrigir. O `Event` aninhado saiu do JSON-LD dos artigos em 07/05/2026 (`f1fb32fc6`); nenhum template publica `Event` hoje (conferido nas páginas de edição e de artigo). As mensagens refletem páginas ainda não relidas na época.
+- **4 páginas com "Cópia, canônica diferente"** (`sdbr08-156`, `sdbr05-001`, `sdbr08-090`, `sdbr05-028`): a página de referência é o link de download de PDF do OJS antigo (`publicacoes.../anais/article/download/...`), que faz 301 para a página do artigo; canônica escolhida pelo Google "N/D". Mesmo mecanismo dos nacionais (endereço antigo como representante). Sem ação.
+- GSC sem assistente de IA nesta conta: só "Personalize seu relatório de performance usando IA" (filtros) e o relatório "Recursos de IA generativa" (Beta): 14 impressões e 1 clique em 3 meses, inclusive de páginas fora do índice (home, `sdsul08-005`, `sdnne04-019`).
