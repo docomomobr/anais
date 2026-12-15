@@ -1417,3 +1417,15 @@ Leitura:
 Página de artigo: ~1.220 palavras visíveis, das quais ~390 de resumo; o registro do Zenodo repete o resumo e declara `isIdenticalTo` a página do site; o PDF fica só no Zenodo (`citation_pdf_url`).
 
 O que o deploy de hoje já ataca: o rastreamento gasto em 7.595 páginas de palavra-chave (agora `noindex` e fora do sitemap) e a home sem conteúdo. Medir em 14/01 e 13/02/2027.
+
+### 2026-12-15 — GSC: indexação da home pedida e sitemap reenviado; checagem de SEO no CI
+
+GSC (conta Tesouraria): pedida a indexação de `https://anais.docomomobrasil.com/` ("Indexação solicitada", fila prioritária), com o texto-rascunho do patch 3, por decisão do Danilo; sitemap `sitemap.xml` reenviado ("Sitemap enviado"). Na primeira tentativa, um clique por texto em "ENVIAR" abriu o formulário de feedback do Google, que foi fechado sem envio; o botão do sitemap foi clicado pelo elemento do cartão.
+
+Para os defeitos não voltarem com seminário novo: os patches 1–3 já estão no código (`db2hugo.py` e templates), que todo seminário atravessa. Faltava a trava. Novo `scripts/check_site_seo.py`, no `deploy.yml` depois do build do Hugo, com falha que barra o deploy se:
+- algum artigo com palavras-chave PT no banco sair com outra lista em `citation_keywords`;
+- algum link de página de artigo para palavra-chave ou autor apontar para página inexistente;
+- alguma página de palavra-chave estiver sem `noindex, follow` ou no sitemap (só as três listagens gerais podem estar);
+- a home estiver sem `h1` ou com imagem sem `alt`.
+
+Teste: no build atual passa (2.468 artigos conferidos; 3.104 páginas; 7.595 termos); no build de `badaf7b01` falha nos quatro itens (1.632 artigos com lista errada, 2.854 destinos inexistentes, 8.980 termos sem `noindex`, 9.012 no sitemap, home sem `h1` e 47 imagens sem `alt`). No CI (commit `60a14dc1a`) passou nos quatro, em menos de 1 s.
