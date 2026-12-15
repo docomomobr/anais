@@ -1476,3 +1476,7 @@ Diagnóstico a partir das listas do site: termos com pontuação sobrando (`, Ju
 Lista revisada pelo Danilo (HTML clicável; todas as 125 propostas aprovadas): `revisao/keywords-candidatos-261215.tsv`. Script `scripts/checar_keywords.py` (gera TSV/HTML e aplica com `--aplicar`). Aplicado no `anais.db` em 104 células de 80 artigos (PT: 8.207 → 8.229 termos; EN/ES incluídos), após backup `anais.db.backup_keywords_261215`. `anais.sql` regenerado (`dump_anais_db.py`) e publicado; CI regenera o site.
 
 Fica pendente ajustar o extrator (`extrair_fontes_plumber.py`) para não juntar quebra de linha com vírgula e não gravar anotação de revisão, e o `check_quality.py` para avisar desses padrões. Também há 20 artigos com `keywords` como texto corrido (`a; b; c`) em vez de JSON, fora desta limpeza.
+
+### 2026-12-15 — Palavras-chave como texto corrido convertidas para JSON
+
+Os 19 artigos (28 campos: 17 em `keywords`, 9 em `keywords_en`, 2 em `keywords_es`) que tinham as palavras-chave gravadas como texto `a; b; c` em vez de lista JSON foram convertidos, separando por `;`. O `db2hugo.py` tratava esse texto como um único termo (ou quebrava por vírgula), então essas palavras-chave não apareciam separadas nas páginas nem na taxonomia. Backup em `anais.db.backup_keywords_json_261215`; `anais.sql` regenerado e publicado. Não restou nenhum campo de palavra-chave fora de JSON.
