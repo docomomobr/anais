@@ -108,6 +108,7 @@ Em `.credentials` e `.env` (ambos gitignored). Scripts leem de variáveis de amb
 | `scripts/clean_references.py` | Limpeza de refs: split, backfill, join URLs. `--dry-run`, `--slug` |
 | `scripts/check_references.py` | Detecta erros em refs. `--summary`, `--slug`, `--type` |
 | `scripts/validate_metadata.py` | Validação pós-pipeline. `--fix`, `--dry-run`, `--slug` |
+| `scripts/numeros_acervo.py` | Números do acervo do banco (só `SEMINARS`). CI: `--data` alimenta a `/editorial`, `--check` avisa defasagem. Seminário novo: `--write` (`.zenodo.json`, `README.md`) + release |
 | `scripts/check_site_seo.py` | Checa o site gerado (roda no CI e barra o deploy): palavras-chave PT, links de termo/autor, `noindex`/sitemap das palavras-chave, `h1`/`alt` da home. `--public`, `--db` |
 | `scripts/upload_zenodo.py` | Upload PDFs para Zenodo. `--dry-run`, `--all` |
 | `scripts/fix_zenodo_metadata.py` | Corrige metadados no Zenodo. `--dry-run`, aceita IDs |

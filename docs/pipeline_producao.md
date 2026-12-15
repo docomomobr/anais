@@ -289,6 +289,16 @@ git push
 
 **NÃO** usar `db2hugo.py --all` + commit de `site/content/` como forma de publicar. A geração de conteúdo acontece no workflow, não localmente.
 
+### 3.2.1. Atualizar os números do acervo (todo seminário novo)
+
+Os totais do acervo (seminários, artigos, autores, % com ORCID, tabela por âmbito com período) saem do banco por `scripts/numeros_acervo.py`, contando só os seminários de `SEMINARS`. Onde aparecem:
+
+- **Home** — automático (o template conta no build).
+- **`/editorial`** — automático: o CI grava `site/data/acervo.json` e o shortcode `acervo` monta o texto e a tabela. Build local exige rodar antes `python3 scripts/numeros_acervo.py --data site/data/acervo.json`.
+- **`.zenodo.json` e `README.md`** — MANUAL. Depois de pôr o slug em `SEMINARS`: `python3 scripts/numeros_acervo.py --write`, commit dos dois e **release no GitHub** para o Zenodo publicar nova versão do dataset (`docs/zenodo_dataset.md`). Se esquecer, o CI avisa (`::warning::` no log do deploy), sem barrar.
+
+Seminário de âmbito novo (prefixo de slug que não está em `AMBITOS` no script) faz o script parar com erro: acrescentar o prefixo e o rótulo na lista.
+
 ### 3.3. Atualizar seminários já publicados
 
 Alterações no banco (títulos, abstracts, refs, autores) são automaticamente refletidas no próximo deploy — basta fazer push de `anais.sql`. O workflow regenera o conteúdo Hugo a partir do banco.

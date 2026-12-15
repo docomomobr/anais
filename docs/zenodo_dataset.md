@@ -39,7 +39,7 @@ Tentar criar/atualizar o dataset via API InvenioRDM (POST /versions, PUT /draft)
 
 Na raiz do repositório. Campos que tipicamente mudam:
 
-- `description`: totais de seminários, artigos, autores; tabela de âmbitos; novos parágrafos
+- `description`: totais de seminários, artigos, autores, % com ORCID e tabela de âmbitos — **não editar à mão**: `python3 scripts/numeros_acervo.py --write` (reescreve também o `README.md`); novos parágrafos, à mão
 - `keywords`: se necessário
 - `related_identifiers`: se houver novas relações
 
@@ -48,11 +48,12 @@ Na raiz do repositório. Campos que tipicamente mudam:
 Manter sincronizado com `.zenodo.json`:
 - `site/content/editorial/index.md` — texto do site
 - A description do `.zenodo.json` é uma versão HTML do editorial
+- Os números do acervo no editorial NÃO se editam: vêm do shortcode `acervo`, alimentado no CI por `numeros_acervo.py`. Só o texto corrido se sincroniza à mão.
 
 ### 3. Commit e push
 
 ```bash
-git add .zenodo.json site/content/editorial/index.md
+git add .zenodo.json README.md site/content/editorial/index.md
 git commit -m "zenodo: atualiza dataset (N seminários, M artigos)"
 git push
 ```
@@ -100,3 +101,4 @@ O Zenodo detecta a release automaticamente e publica nova versão do dataset com
 | v1.0 | 2026-03-28 | 45 seminários, 2.714 artigos, 2.461 autores |
 | v1.1 | 2026-03-29 | +idc06 (53 artigos) → 46 seminários, 2.767 artigos, 2.514 autores |
 | v1.2 | 2026-04-06 | +sdbr16 (333 artigos) → 47 seminários, 3.100 artigos, 2.714 autores |
+| v1.3 | 2026-12-15 | Números recalculados do banco: 47 seminários, 3.104 artigos, 2.702 autores, 47% com ORCID; períodos por âmbito corrigidos |

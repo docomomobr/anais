@@ -33,18 +33,7 @@ Essa separação é intencional. O PDF — objeto primário da publicação acad
 
 ## Acervo
 
-O acervo reúne os anais de **47 seminários** — nacionais, regionais e internacional — realizados entre 1995 e 2025, totalizando **3.104 artigos** de **2.713 autores**.
-
-| Âmbito | Seminários | Artigos | Período |
-|--------|-----------|---------|---------|
-| Nacional | 16 | 1.778 | 1995–2025 |
-| Norte/Nordeste | 10 | 545 | 2006–2025 |
-| Sul | 8 | 326 | 2008–2022 |
-| São Paulo | 6 | 289 | 2007–2024 |
-| Paraná | 2 | 45 | 2012–2015 |
-| Rio de Janeiro | 3 | 42 | 2013–2017 |
-| Minas Gerais | 1 | 26 | 2010 |
-| Internacional | 1 | 53 | 2000 |
+{{< acervo >}}
 
 ## Metadados
 
@@ -63,7 +52,7 @@ Cada artigo foi descrito com os seguintes metadados, quando disponíveis na publ
 | Eixo temático / Sessão | Divisão temática do evento, conforme a programação original |
 | ISBN | Do volume dos anais |
 
-Os ORCIDs foram obtidos por busca automatizada na API pública do ORCID, com verificação manual dos resultados. Cerca de 57% dos autores possuem ORCID identificado.
+Os ORCIDs foram obtidos por busca automatizada na API pública do ORCID, com verificação manual dos resultados. Cerca de {{< acervo "orcid" >}}% dos autores possuem ORCID identificado.
 
 ## Padrões e normas
 

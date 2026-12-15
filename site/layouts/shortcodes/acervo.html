@@ -1,0 +1,22 @@
+{{- /* Números do acervo, calculados do anais.db por scripts/numeros_acervo.py,
+       que grava site/data/acervo.json no CI antes do build.
+       Uso: {{< acervo >}} (frase + tabela) ou {{< acervo "orcid" >}} (só o percentual). */ -}}
+{{- $n := site.Data.acervo -}}
+{{- if not $n -}}
+  {{- errorf "site/data/acervo.json ausente: rode python3 scripts/numeros_acervo.py --data site/data/acervo.json" -}}
+{{- end -}}
+{{- if eq (.Get 0) "orcid" -}}
+{{ $n.orcid_pct }}
+{{- else -}}
+<p>O acervo reúne os anais de <strong>{{ $n.seminarios }} seminários</strong> — nacionais, regionais e internacional — realizados entre {{ $n.ano_inicio }} e {{ $n.ano_fim }}, totalizando <strong>{{ lang.FormatNumberCustom 0 $n.artigos "- , ." }} artigos</strong> de <strong>{{ lang.FormatNumberCustom 0 $n.autores "- , ." }} autores</strong>.</p>
+<table>
+<thead>
+<tr><th>Âmbito</th><th>Seminários</th><th>Artigos</th><th>Período</th></tr>
+</thead>
+<tbody>
+{{- range $n.ambitos }}
+<tr><td>{{ .ambito }}</td><td>{{ .seminarios }}</td><td>{{ lang.FormatNumberCustom 0 .artigos "- , ." }}</td><td>{{ .periodo }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- end -}}

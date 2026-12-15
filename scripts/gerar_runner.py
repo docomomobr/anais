@@ -327,6 +327,9 @@ Referência: [pipeline_producao.md](../docs/pipeline_producao.md)
   ```
 - [ ] Gravar DOIs no banco
 - [ ] Dump + commit + push
+- [ ] Publicar no site: `{slug}` na lista `SEMINARS` do `.github/workflows/deploy.yml`
+- [ ] Números do acervo: `python3 scripts/numeros_acervo.py --write` (`.zenodo.json` e `README.md`),
+      commit e release no GitHub (`docs/zenodo_dataset.md`). Home e `/editorial` se atualizam sozinhas.
 """
 
 

@@ -4,7 +4,7 @@ Repositório de metadados, scripts e site estático dos anais dos seminários [D
 
 ## Acervo
 
-O acervo reúne os anais de **45 seminários** Docomomo Brasil — 15 nacionais e 30 regionais (Norte/Nordeste, Sudeste e Sul) — realizados entre 1995 e 2024, totalizando cerca de **2.700 artigos** de mais de **2.400 autores**.
+O acervo reúne os anais de **47 seminários** — nacionais, regionais e internacional — realizados entre 1995 e 2025, totalizando **3.104 artigos** de **2.702 autores**.
 
 ## Arquitetura de publicação
 

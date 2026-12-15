@@ -63,3 +63,6 @@ revisao/campanha-autores/mala-direta*.csv
 
 # Site gerado: o CI constrói do zero a cada deploy; não versionar (decisão de 15/12/2026)
 site/public/
+
+# Números do acervo: gerado do anais.db por scripts/numeros_acervo.py (o CI gera antes do build)
+site/data/acervo.json

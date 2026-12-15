@@ -46,6 +46,13 @@ jobs:
             python3 scripts/db2hugo.py --seminar $s --outdir site/content
           done
 
+      # Números do acervo para a página /editorial (shortcode acervo) e aviso se
+      # .zenodo.json ou README.md defasaram (só aviso: não barra o deploy).
+      - name: Acervo numbers
+        run: |
+          python3 scripts/numeros_acervo.py --data site/data/acervo.json
+          python3 scripts/numeros_acervo.py --check
+
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
