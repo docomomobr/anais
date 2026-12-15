@@ -1468,3 +1468,11 @@ Pendente de decisão do Danilo: ligar o "Enforce HTTPS"; destino das páginas de
 ### 2026-12-15 — "Enforce HTTPS" ligado no GitHub Pages
 
 A conta `danilomm` (a do `gh` pessoal) não é administradora do repositório e a API recusou (404) a alteração do Pages. O `GITHUB_TOKEN` do `.env` do anais é da conta `docomomobr`, com `admin: true`; com ele, `PUT repos/docomomobr/anais/pages -F https_enforced=true` foi aceito. Conferido no ar: `http://anais.docomomobrasil.com/` e `http://.../brasil/sdbr10/sdbr10-107/` respondem 301 para a mesma URL em `https://`; `https://` segue 200. Fecha o item do bloco 1 que estava pendente de administrador.
+
+### 2026-12-15 — Palavras-chave: limpeza de 125 candidatos aprovada pelo Danilo
+
+Diagnóstico a partir das listas do site: termos com pontuação sobrando (`, Juscelino Kubitschek`, `: Arquitetura Moderna`, `– Brasil`), aspas em volta (`“Edifício A Tarde”`), parêntese partido (`(arquitetura moderna` / `Bienal de São Paulo)`), uma anotação de revisão no campo (`Museologia. (tirar uma palavra)`, `sdbr09-089`), vírgulas que eram quebra de linha do PDF (`Jaime, Lerner`, `Mausoléu Castelo, Branco`) ou lista não dividida (`Brasília, Eixão, apropriação, jogos semânticos`), e listas partidas em palavras (`sdbr11-021`, `sdbr11-061`). Muitos erros vêm do PDF original; alguns da extração por `;`/`,` e de quebra de linha.
+
+Lista revisada pelo Danilo (HTML clicável; todas as 125 propostas aprovadas): `revisao/keywords-candidatos-261215.tsv`. Script `scripts/checar_keywords.py` (gera TSV/HTML e aplica com `--aplicar`). Aplicado no `anais.db` em 104 células de 80 artigos (PT: 8.207 → 8.229 termos; EN/ES incluídos), após backup `anais.db.backup_keywords_261215`. `anais.sql` regenerado (`dump_anais_db.py`) e publicado; CI regenera o site.
+
+Fica pendente ajustar o extrator (`extrair_fontes_plumber.py`) para não juntar quebra de linha com vírgula e não gravar anotação de revisão, e o `check_quality.py` para avisar desses padrões. Também há 20 artigos com `keywords` como texto corrido (`a; b; c`) em vez de JSON, fora desta limpeza.

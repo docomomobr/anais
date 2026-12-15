@@ -1,0 +1,126 @@
+tipo	id	campo	termo_atual	proposta	categoria	observacao
+termo	sdnne07-028	keywords	Materialidade, Superfície Pétrea	Materialidade | Superfície Pétrea	virgula	
+termo	sdnne07-033	keywords	migrações, Nordeste	migrações | Nordeste	virgula	
+lista_inteira	sdsul02-020	keywords	Arquitetura | Moderna | planos	Arquitetura Moderna | planos	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdsul04-024	keywords	Eladio Dieste, Atlántida, Durazno	Eladio Dieste | Atlántida | Durazno	virgula	
+termo	sdsul06-022	keywords	“Grupo do Paraná”	Grupo do Paraná	aspas	
+termo	sdsp03-033	keywords	Sanovicz, Abrahão Velvu, 1934 – 1999	MANTER	virgula	
+lista_inteira	sdsp08-030	keywords	Arquitetura | Moderna | Deambular	Arquitetura Moderna | Deambular	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdsp09-019	keywords	São Vicente, SP	MANTER	virgula	
+termo	sdbr05-021	keywords	arquitetura moderna brasileira, arquitetura moderna pernambucana	arquitetura moderna brasileira | arquitetura moderna pernambucana	virgula	
+termo	sdbr05-023	keywords	(arquitetura moderna	arquitetura moderna	parentese	
+termo	sdbr05-023	keywords	Bienal de São Paulo)	Bienal de São Paulo	parentese	
+lista_inteira	sdbr06-009	keywords	Arquitetura | Moderna	Arquitetura Moderna	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdbr06-010	keywords	arquitetura moderna, homem moderno	arquitetura moderna | homem moderno	virgula	
+termo	sdbr08-028	keywords	1959	MANTER	ano	consta como palavra-chave no original (sdbr08-028)
+termo	sdbr08-075	keywords	Hospital de Clínicas de Porto Alegre, Palácio da Justiça de Porto Alegre	Hospital de Clínicas de Porto Alegre | Palácio da Justiça de Porto Alegre	virgula	
+termo	sdbr08-098	keywords	artista colonial, historiografia de arte modernista	artista colonial | historiografia de arte modernista	virgula	
+termo	sdbr08-173	keywords	, Rio de Janeiro	Rio de Janeiro	ponta	
+termo	sdbr08-181	keywords	Arquitetura Moderna – São Paulo, SP, Brasil	MANTER	virgula	
+termo	sdbr08-181	keywords	Candia, Salvador	MANTER	virgula	
+termo	sdbr08-181	keywords	Gasperini, Gian Carlo	MANTER	virgula	
+termo	sdbr09-061	keywords	Arquitetura brutalista, arquitetura do pós-guerra	Arquitetura brutalista | arquitetura do pós-guerra	virgula	
+termo	sdbr09-071	keywords	“Edifício A Tarde”	Edifício A Tarde	aspas	
+termo	sdbr09-089	keywords	Museologia. (tirar uma palavra)	Museologia	anotacao	bilhete da revisão dentro do campo; termo base provável
+termo	sdbr09-133	keywords	Plano urbanístico, Paulo Mendes da Rocha, Arquitetura brasileira	Plano urbanístico | Paulo Mendes da Rocha | Arquitetura brasileira	virgula	
+termo	sdbr09-140	keywords	: Arquitetura Moderna	Arquitetura Moderna	ponta	
+termo	sdbr10-031	keywords	“poética da economia”	poética da economia	aspas	
+termo	sdbr10-070	keywords	‘Coração da cidade’	Coração da cidade	aspas	
+lista_inteira	sdbr11-021	keywords	Arquitetura | Moderna | (CE)	Arquitetura Moderna (CE) | Fortaleza | Sérgio Bernardes | Flexibilidade	lista_mal_segmentada	conferida na fonte (PDF)
+lista_inteira	sdbr11-061	keywords	Arquitetura | Moderna | Reuso | de | Interior	Arquitetura Moderna | Reuso de Interior	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdbr12-009	keywords	Brasília, Eixão, apropriação, jogos semânticos	Brasília | Eixão | apropriação | jogos semânticos	virgula	
+termo	sdbr12-010	keywords	Oswaldo Bratke, Pierre Koenig	Oswaldo Bratke | Pierre Koenig	virgula	
+termo	sdbr12-026	keywords	edifício de apartamentos duplex, apartamentos de luxo	edifício de apartamentos duplex | apartamentos de luxo	virgula	
+termo	sdbr12-027	keywords	revistas de arquitetura, Oscar Niemeyer	revistas de arquitetura | Oscar Niemeyer	virgula	
+termo	sdbr12-046	keywords	mercado imobiliário, Fortaleza	mercado imobiliário | Fortaleza	virgula	
+termo	sdbr12-054	keywords	forma, expressão, racionalidade	forma | expressão | racionalidade	virgula	
+termo	sdbr13-036	keywords	Laboratório da, Febre Amarela	Laboratório da Febre Amarela	virgula	
+termo	sdbr13-046	keywords	, Juscelino Kubitschek	Juscelino Kubitschek	ponta	
+termo	sdbr13-047	keywords	, Juscelino Kubitschek	Juscelino Kubitschek	ponta	
+termo	sdbr13-069	keywords	– Brasil	REMOVER	ponta	fragmento de "Arquitetura Contemporânea – Brasil" (ver fonte); conferir
+termo	sdbr13-100	keywords	, embaixadas	embaixadas	ponta	
+termo	sdbr13-113	keywords	Azulejo semi-industrial, arte, patrimônio moderno	Azulejo semi-industrial | arte | patrimônio moderno	virgula	
+termo	sdbr13-148	keywords	Museu da Cidade, de Brasília	Museu da Cidade de Brasília	virgula	
+termo	sdbr13-154	keywords	, Arquitetura Moderna em Bogotá	Arquitetura Moderna em Bogotá	ponta	
+termo	sdbr13-169	keywords	, regionalismo	regionalismo	ponta	
+termo	sdbr14-010	keywords	Jaime, Lerner	Jaime Lerner	virgula	
+termo	sdbr14-030	keywords	João Filgueiras, Lima	João Filgueiras Lima	virgula	
+termo	sdbr14-034	keywords	, patrimônio histórico	patrimônio histórico	ponta	
+termo	sdbr14-038	keywords	conservação, ção da arquitetura	conservação da arquitetura	virgula	
+termo	sdbr14-078	keywords	Marcello Piacentini, Le Corbusier	Marcello Piacentini | Le Corbusier	virgula	
+termo	sdbr14-090	keywords	, Patrimônio Histórico	Patrimônio Histórico	ponta	
+termo	sdbr14-090	keywords	, Lucio Costa	Lucio Costa	ponta	
+termo	sdbr14-091	keywords	Mausoléu Castelo, Branco	Mausoléu Castelo Branco	virgula	
+termo	sdbr14-096	keywords	Sítio Roberto, Burle Marx	Sítio Roberto Burle Marx	virgula	
+termo	sdbr14-108	keywords	, Arquitetura moderna	Arquitetura moderna	ponta	
+termo	sdbr14-110	keywords	Pré-fabricação e, Madeira	Pré-fabricação e Madeira	virgula	
+termo	sdbr14-114	keywords	análises, cartográficas	análises cartográficas	virgula	
+termo	sdbr14-115	keywords	Edifício Nossa Senhora da, Ponte	Edifício Nossa Senhora da Ponte	virgula	
+termo	sdbr14-121	keywords	, Arquitetura Moderna	Arquitetura Moderna	ponta	
+termo	sdbr14-121	keywords	, Lucjan Korngold	Lucjan Korngold	ponta	
+termo	sdbr14-121	keywords	, Francisco Beck	Francisco Beck	ponta	
+termo	sdnne10-017	keywords	São Luís, Braga Diniz	São Luís | Braga Diniz	virgula	EN tem os dois separados (São Luís | Braga Diniz)
+termo	sdnne01-012	keywords	cultura popular, cultura moderna	cultura popular | cultura moderna	virgula	
+termo	sdnne01-012	keywords	Salvador, São Paulo	Salvador | São Paulo	virgula	
+termo	sdnne01-037	keywords	arquitetura moderna em Natal, brutalismo potiguar	arquitetura moderna em Natal | brutalismo potiguar	virgula	
+termo	sdnne01-041	keywords	arquitetura vertical de Aracaju, arquitetura moderna	arquitetura vertical de Aracaju | arquitetura moderna	virgula	
+termo	sdnne05-005	keywords_en	Modern Architecture, Fortaleza	Modern Architecture | Fortaleza	virgula	conferir: PT traz "Arquitetura Modernista Fortaleza"
+termo	sdnne07-028	keywords_en	Materiality, Stone Surface	Materiality | Stone Surface	virgula	
+termo	sdnne07-033	keywords_en	migrations, Northeast	migrations | Northeast	virgula	
+termo	sdnne08-006	keywords_en	Verticalization, Modernism	Verticalization | Modernism	virgula	
+termo	sdnne08-011	keywords_en	Zélia Maia Nobre, Maceió-AL	Zélia Maia Nobre | Maceió-AL	virgula	conferir com a fonte: PT tem Zélia Maia Nobre e Maceió separados
+termo	sdnne08-039	keywords_en	Urban landscape, Historiography	Urban landscape | Historiography	virgula	
+termo	sdsul04-024	keywords_en	Eladio Dieste, Atlántida, Durazno	Eladio Dieste | Atlántida | Durazno	virgula	
+termo	sdsul06-022	keywords_en	“Paraná Team”	Paraná Team	aspas	
+termo	sdsp06-008	keywords_en	Natal, RN	MANTER	virgula	
+lista_inteira	sdsp08-030	keywords_en	Architecture | Modern | Walkability	Modern Architecture | Walkability	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdsp09-019	keywords_en	São Vicente, SP	MANTER	virgula	
+termo	sdbr05-022	keywords_en	(regional identity	regional identity	parentese	
+termo	sdbr05-022	keywords_en	modern brazilian architecture)	modern brazilian architecture	parentese	
+lista_inteira	sdbr06-009	keywords_en	Architecture | Modern	Modern Architecture	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdbr07-049	keywords_en	restoration, rehabilitation	restoration | rehabilitation	virgula	
+termo	sdbr08-028	keywords_en	1959	MANTER	ano	consta como palavra-chave no original (sdbr08-028)
+termo	sdbr08-075	keywords_en	Hospital de Clínicas de Porto Alegre, Palácio da Justiça de Porto Alegre	Hospital de Clínicas de Porto Alegre | Palácio da Justiça de Porto Alegre	virgula	
+termo	sdbr08-098	keywords_en	colonial artist, modernist history of art	colonial artist | modernist history of art	virgula	
+termo	sdbr08-149	keywords_en	“Protomodernismo”	Protomodernismo	aspas	
+termo	sdbr08-181	keywords_en	Modern Architecture – São Paulo, SP, Brazil	MANTER	virgula	
+termo	sdbr08-181	keywords_en	Candia, Salvador	MANTER	virgula	
+termo	sdbr08-181	keywords_en	Gasperini, Gian Carlo	MANTER	virgula	
+termo	sdbr09-065	keywords_en	Architecture cemetery, Modern Architecture, Rio de Janeiro	Architecture cemetery | Modern Architecture | Rio de Janeiro	virgula	
+termo	sdbr09-071	keywords_en	“Edifício A Tarde”	Edifício A Tarde	aspas	
+termo	sdbr09-080	keywords_en	“New School”	New School	aspas	
+termo	sdbr09-081	keywords_en	'Sistema Básico'	Sistema Básico	aspas	
+termo	sdbr09-119	keywords_en	Parque do Flamengo, Glória Marina, Twentieth Century heritage	Parque do Flamengo | Glória Marina | Twentieth Century heritage	virgula	
+termo	sdbr09-133	keywords_en	Urban Plan, Paulo Mendes da Rocha, Brazilian Architecture	Urban Plan | Paulo Mendes da Rocha | Brazilian Architecture	virgula	
+termo	sdbr09-133	keywords_en	nature/city, memory	nature/city | memory	virgula	
+termo	sdbr10-018	keywords_en	“Brutalismo Paulista” movement	Brutalismo Paulista movement	aspas	
+termo	sdbr10-031	keywords_en	"poética da economia"	poética da economia	aspas	
+termo	sdbr10-031	keywords_en	1960-1970’s years	MANTER	ano	consta como palavra-chave no original (sdbr10-031)
+termo	sdbr10-070	keywords_en	‘Heart of the city’	Heart of the city	aspas	
+termo	sdbr10-106	keywords_en	“São Paulo School of Architecture”	São Paulo School of Architecture	aspas	
+lista_inteira	sdbr11-021	keywords_en	Modern | Architecture | (CE)	Modern Architecture (CE) | Fortaleza | Sérgio Bernardes | Flexibility	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdbr11-022	keywords_en	“Evocative”reconstruction	Evocative reconstruction	aspas	falta espaço após a aspa (fonte)
+lista_inteira	sdbr11-061	keywords_en	Modern | Architecture | Re-­‐use | Interior | Design	Modern Architecture | Re-use | Interior Design	lista_mal_segmentada	conferida na fonte (PDF)
+termo	sdbr12-009	keywords_en	Brasília, Eixão, appropriation, semantics game	Brasília | Eixão | appropriation | semantics game	virgula	
+termo	sdbr12-021	keywords_en	Oral history, Patrimony	Oral history | Patrimony	virgula	
+termo	sdbr12-026	keywords_en	Duplex apartment building, luxury apartments	Duplex apartment building | luxury apartments	virgula	
+termo	sdbr12-027	keywords_en	Módulo, architecture magazines, Oscar Niemeyer	Módulo | architecture magazines | Oscar Niemeyer	virgula	
+termo	sdbr12-032	keywords_en	Goiânia, Modern city, Modern urbanism	Goiânia | Modern city | Modern urbanism	virgula	
+termo	sdbr12-043	keywords_en	Paulo Mendes da Rocha, Maringá, BANESPA, banking architecture	Paulo Mendes da Rocha em Maringá | BANESPA | banking architecture	virgula	conferir: PT traz "Paulo Mendes da Rocha em Maringá"; provável termo composto
+termo	sdbr12-046	keywords_en	modern architecture, real estate market	modern architecture | real estate market	virgula	
+termo	sdbr12-054	keywords_en	form, racionality, expression	form | racionality | expression	virgula	
+termo	sdbr12-062	keywords_en	preservation, modern architecture, village of the operators Jaguara	preservation | modern architecture | village of the operators Jaguara	virgula	
+termo	sdbr13-046	keywords_en	Juscelino, Kubitschek	Juscelino Kubitschek	virgula	
+termo	sdbr13-047	keywords_en	Juscelino, Kubitschek	Juscelino Kubitschek	virgula	
+termo	sdbr13-098	keywords_en	Instituto, Moreira Salles	Instituto Moreira Salles	virgula	
+termo	sdbr13-100	keywords_en	Olavo Redig, de Campos	Olavo Redig de Campos	virgula	
+termo	sdbr13-145	keywords_en	comercial and services buildings, history	comercial and services buildings | history	virgula	
+termo	sdbr13-148	keywords_en	Museum of the City, of Brasília	Museum of the City of Brasília	virgula	
+termo	sdbr13-155	keywords_en	“brasility”	brasility	aspas	
+termo	sdnne07-012	keywords_es	Cartografía, Conservación del Patrimonio	Cartografía | Conservación del Patrimonio	virgula	
+termo	sdnne07-028	keywords_es	Materialidad, Superficie pétrea	Materialidad | Superficie pétrea	virgula	
+termo	sdnne07-036	keywords_es	Reutilización, Orla Taumanan, Boa Vista	Reutilización | Orla Taumanan | Boa Vista	virgula	
+termo	sdnne07-064	keywords_es	Inmuebles Patrimoniales, Mantenimiento	Inmuebles Patrimoniales | Mantenimiento	virgula	
+termo	sdnne08-022	keywords_es	Arquitectura Moderna, Pernambuco, Delfim Amorim, Iglesia Católica, Seminario Regional del Noreste	Arquitectura Moderna | Pernambuco | Delfim Amorim | Iglesia Católica | Seminario Regional del Noreste	virgula	
+termo	sdsul04-045	keywords_es	Casa Labbé, Emilio Duhart	Casa Labbé | Emilio Duhart	virgula	
+termo	sdsp09-019	keywords_es	São Vicente, SP	MANTER	virgula	
