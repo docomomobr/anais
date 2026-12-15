@@ -34,7 +34,7 @@
     }
     {{ end -}}
   ],
-  {{ with .Params.keywords -}}
+  {{ with .Params.keywords_pt -}}
   "keywords": [{{ range $i, $kw := . }}{{ if $i }}, {{ end }}"{{ $kw }}"{{ end }}],
   {{ end -}}
   "isPartOf": {

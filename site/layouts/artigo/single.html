@@ -23,8 +23,7 @@
     {{ range $i, $au := .Params.authors }}
     <span class="author" itemscope itemtype="https://schema.org/Person">
       {{ if $i }}<span class="sep">; </span>{{ end }}
-      {{ $authorSlug := printf "%s, %s" $au.familyname $au.givenname | urlize }}
-      <a href="{{ printf "/autores/%s/" $authorSlug | relURL }}" itemprop="name" class="author-link">{{ $au.givenname }} {{ $au.familyname }}</a>
+      <a href="{{ partial "termo-url.html" (dict "pagina" $ "tax" "autores" "termo" (printf "%s, %s" $au.familyname $au.givenname)) }}" itemprop="name" class="author-link">{{ $au.givenname }} {{ $au.familyname }}</a>
       {{ with $au.orcid }}
       <a href="https://orcid.org/{{ . }}" target="_blank" rel="noopener" class="orcid-link" title="ORCID: {{ . }}">
         <img src="{{ "img/orcid.svg" | relURL }}" alt="ORCID" class="orcid-icon">
@@ -106,20 +105,20 @@
   {{ with .Params.abstract }}
   <section class="abstract"><h2>Resumo</h2><div itemprop="abstract">{{ . | htmlEscape | replaceRE "\n\n+" "</p><p>" | printf "<p>%s</p>" | safeHTML }}</div></section>
   {{ end }}
-  {{ with .Params.keywords }}
-  <section class="keywords-section"><h2>Palavras-chave</h2><ul class="keyword-list">{{ range . }}<li><a href="{{ printf "/palavras-chave/%s/" (. | urlize) | relURL }}">{{ . }}</a></li>{{ end }}</ul></section>
+  {{ with .Params.keywords_pt }}
+  <section class="keywords-section"><h2>Palavras-chave</h2><ul class="keyword-list">{{ range . }}<li><a href="{{ partial "termo-url.html" (dict "pagina" $ "tax" "palavras-chave" "termo" .) }}">{{ . }}</a></li>{{ end }}</ul></section>
   {{ end }}
   {{ with .Params.abstract_en }}
   <section class="abstract abstract-en" lang="en"><h2>Abstract</h2><div>{{ . | htmlEscape | replaceRE "\n\n+" "</p><p>" | printf "<p>%s</p>" | safeHTML }}</div></section>
   {{ end }}
   {{ with .Params.keywords_en }}
-  <section class="keywords-section"><h2>Keywords</h2><ul class="keyword-list">{{ range . }}<li><a href="{{ printf "/palavras-chave/%s/" (. | urlize) | relURL }}">{{ . }}</a></li>{{ end }}</ul></section>
+  <section class="keywords-section"><h2>Keywords</h2><ul class="keyword-list">{{ range . }}<li><a href="{{ partial "termo-url.html" (dict "pagina" $ "tax" "keywords" "termo" .) }}">{{ . }}</a></li>{{ end }}</ul></section>
   {{ end }}
   {{ with .Params.abstract_es }}
   <section class="abstract abstract-es" lang="es"><h2>Resumen</h2><div>{{ . | htmlEscape | replaceRE "\n\n+" "</p><p>" | printf "<p>%s</p>" | safeHTML }}</div></section>
   {{ end }}
   {{ with .Params.keywords_es }}
-  <section class="keywords-section"><h2>Palabras clave</h2><ul class="keyword-list">{{ range . }}<li><a href="{{ printf "/palavras-chave/%s/" (. | urlize) | relURL }}">{{ . }}</a></li>{{ end }}</ul></section>
+  <section class="keywords-section"><h2>Palabras clave</h2><ul class="keyword-list">{{ range . }}<li><a href="{{ partial "termo-url.html" (dict "pagina" $ "tax" "palabras-clave" "termo" .) }}">{{ . }}</a></li>{{ end }}</ul></section>
   {{ end }}
 
   {{/* Como citar — ABNT NBR 6023:2018 */}}

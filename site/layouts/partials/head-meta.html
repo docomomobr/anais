@@ -35,7 +35,7 @@
 {{ with .Params.abstract -}}
 <meta name="citation_abstract" content="{{ . | plainify | truncate 500 }}">
 {{ end -}}
-{{ range .Params.keywords -}}
+{{ range .Params.keywords_pt -}}
 <meta name="citation_keywords" content="{{ . }}">
 {{ end -}}
 <meta name="citation_language" content="{{ .Params.locale | default "pt-BR" }}">
@@ -52,7 +52,7 @@
 {{ range .Params.authors -}}
 <meta name="DC.creator" content="{{ .familyname }}, {{ .givenname }}">
 {{ end -}}
-{{ range .Params.keywords -}}
+{{ range .Params.keywords_pt -}}
 <meta name="DC.subject" content="{{ . }}">
 {{ end -}}
 {{ with .Params.abstract -}}
@@ -114,7 +114,7 @@
 {{ range $.Params.authors -}}
 <meta property="article:author" content="{{ .givenname }} {{ .familyname }}">
 {{ end -}}
-{{ range $.Params.keywords -}}
+{{ range $.Params.keywords_pt -}}
 <meta property="article:tag" content="{{ . }}">
 {{ end -}}
 

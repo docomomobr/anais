@@ -1,0 +1,9 @@
+{{- /* URL de um termo de taxonomia, tirada da própria página do termo.
+       urlize é só o recurso final: diverge do slug real em termos com
+       travessão, "&", barra etc. e gerava links quebrados. */ -}}
+{{- $url := printf "/%s/%s/" .tax (.termo | urlize) | relURL -}}
+{{- $alvo := lower .termo -}}
+{{- range .pagina.GetTerms .tax -}}
+  {{- if eq (lower .Data.Term) $alvo }}{{ $url = .RelPermalink }}{{ end -}}
+{{- end -}}
+{{- return $url -}}

@@ -305,9 +305,10 @@ def write_article_page(outdir, article, authors, seminar, ambito_slug, ambito_no
     if article['abstract']:
         lines.append(f'abstract: {yaml_multiline(article["abstract"])}')
 
-    # Keywords
+    # Keywords PT — chave própria: 'keywords' é a taxonomia EN (abaixo) e,
+    # repetida no mesmo front matter, a segunda ocorrência sobrescreve a primeira
     if keywords:
-        lines.append('keywords:')
+        lines.append('keywords_pt:')
         for kw in keywords:
             lines.append(f'  - "{yaml_escape(kw)}"')
 
