@@ -60,3 +60,6 @@ docs/archive/devlog_*.md
 .venv-fulltext/
 revisao/campanha-autores/*.csv
 revisao/campanha-autores/mala-direta*.csv
+
+# Site gerado: o CI constrói do zero a cada deploy; não versionar (decisão de 15/12/2026)
+site/public/
