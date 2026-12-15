@@ -1381,3 +1381,13 @@ Observações:
 - `site/public/` e `site/content/` são versionados no repositório, mas o deploy não os usa (o CI regenera e constrói do zero). Um build local sobrescreve os dois; antes de commitar, restaurar com `git checkout -- site/public site/content` e `git clean -fd` nessas pastas.
 - O CI avisa que `actions/checkout@v4` e `actions/upload-artifact@v4` usam Node.js 20, já obsoleto. Não tratado.
 - Patch 4 (texto integral sdnne10) continua retido, à espera da leitura humana dos 37 textos.
+
+### 2026-12-15 — Pasta do Dropbox volta a ser o repositório; `site/public/` sai do versionamento
+
+A pasta `~/Dropbox/docomomo/26-27/anais/` estava sem `.git` (causa não apurada; as subpastas têm data de 08/11). O `.git` do clone de trabalho (`/tmp/anais-seo`, em `5b413a384`, igual a `origin/main`) foi copiado para ela, sem tocar nos arquivos. O `git status` mostrou três grupos de diferença, decididos pelo Danilo:
+
+- `site/public/` — 71.456 arquivos (544 MB), cópia antiga do site gerado, de 06/04/2026, ausente no Dropbox. O deploy não a usa (o CI gera o site do zero). Decisão: sai do versionamento (`git rm -r --cached`) e entra no `.gitignore`. Resolve a pendência anotada em 07/10.
+- `CLAUDE.md` → `AGENTS.md` — conversão pela norma da máquina (o `CLAUDE.md` vira `@AGENTS.md`). Decisão: versionar os dois, com os itens novos do checklist (ORCID da ficha 1224, estado do SEO, git).
+- 335 arquivos locais nunca versionados (backups do banco, fontes do sdbr16, scripts avulsos, `handoff.md`, `tmp/`, `revisao/sdnne10-texto-integral/`) — ficam como estão. Por isso, `git add` sempre com arquivos nomeados.
+
+Commit e push passam a sair da própria pasta do Dropbox; o clone em `/tmp` fica dispensável.
