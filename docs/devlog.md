@@ -1480,3 +1480,8 @@ Fica pendente ajustar o extrator (`extrair_fontes_plumber.py`) para não juntar 
 ### 2026-12-15 — Palavras-chave como texto corrido convertidas para JSON
 
 Os 19 artigos (28 campos: 17 em `keywords`, 9 em `keywords_en`, 2 em `keywords_es`) que tinham as palavras-chave gravadas como texto `a; b; c` em vez de lista JSON foram convertidos, separando por `;`. O `db2hugo.py` tratava esse texto como um único termo (ou quebrava por vírgula), então essas palavras-chave não apareciam separadas nas páginas nem na taxonomia. Backup em `anais.db.backup_keywords_json_261215`; `anais.sql` regenerado e publicado. Não restou nenhum campo de palavra-chave fora de JSON.
+
+### 2026-12-15 — Extratores e check_quality ajustados contra palavras-chave mal formadas
+
+- `extrair_fontes_plumber.py`, `extrair_metadados_doc.py`, `extrair_metadados_en.py`: nova função `limpar_kw` em cada um — tira pontuação/aspas das pontas (` , : – -`), parêntese partido, anotação de revisão (`(tirar ...)` etc.) e ponto final; aplicada nos termos separados por `;`/`,`/`/`.
+- `check_quality.py`: `check_keyword_format` avisa em `KW!` para campo que não é lista JSON, pontuação inicial, aspas, parêntese partido, anotação de revisão e vírgula seguida de minúscula (provável quebra de linha/lista); inclui `keywords_es`.

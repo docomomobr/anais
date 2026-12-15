@@ -332,9 +332,10 @@ def extract_en_from_plumber(blocks):
     if keywords_en_raw:
         keywords_en_raw = keywords_en_raw.rstrip('.')
         if ';' in keywords_en_raw:
-            kw_list = [k.strip().rstrip('.') for k in keywords_en_raw.split(';') if k.strip()]
+            bruto = keywords_en_raw.split(';')
         else:
-            kw_list = [k.strip().rstrip('.') for k in keywords_en_raw.split(',') if k.strip()]
+            bruto = keywords_en_raw.split(',')
+        kw_list = [limpar_kw(k) for k in bruto]
         kw_list = [k for k in kw_list if len(k) > 1]
         if kw_list:
             result['keywords_en'] = json.dumps(kw_list, ensure_ascii=False)
@@ -870,6 +871,19 @@ def extract_abstract_en(lines):
     return None
 
 
+
+_KW_PONTAS = ' \t,;:–—-\'"“”‘’'
+
+def limpar_kw(k):
+    """Tira pontuação/aspas das pontas e anotação de revisão de um termo de palavra-chave."""
+    k = re.sub(r'\s+', ' ', k or '').strip().strip(_KW_PONTAS).strip()
+    k = re.sub(r'\s*\((?:tirar|revisar|conferir)[^)]*\)', '', k, flags=re.I).strip()
+    if k.startswith('(') and ')' not in k:
+        k = k[1:].strip()
+    if k.endswith(')') and '(' not in k:
+        k = k[:-1].strip()
+    return k.rstrip('.').strip()
+
 def extract_keywords_en(lines):
     """Extrai keywords EN do texto.
 
@@ -890,12 +904,12 @@ def extract_keywords_en(lines):
 
             # Separar por ; ou , ou –
             if ';' in text:
-                keywords = [k.strip().rstrip('.') for k in text.split(';') if k.strip()]
+                bruto = text.split(';')
             elif ' – ' in text:
-                keywords = [k.strip().rstrip('.') for k in text.split(' – ') if k.strip()]
+                bruto = text.split(' – ')
             else:
-                keywords = [k.strip().rstrip('.') for k in text.split(',') if k.strip()]
-
+                bruto = text.split(',')
+            keywords = [limpar_kw(k) for k in bruto]
             keywords = [k for k in keywords if len(k) > 1]
             return keywords if keywords else None
 

@@ -100,6 +100,37 @@ def check_numbered_keywords(val):
         return []
 
 
+
+def check_keyword_format(val):
+    """Problemas de formato em um campo de palavras-chave (texto ou lista JSON)."""
+    if not val:
+        return []
+    val = val.strip()
+    if not val.startswith('['):
+        return ['não é lista JSON (texto corrido)']
+    try:
+        kws = json.loads(val)
+    except json.JSONDecodeError:
+        return ['JSON inválido']
+    if not isinstance(kws, list):
+        return ['não é lista']
+    issues = []
+    for k in kws:
+        if not isinstance(k, str):
+            continue
+        s = k.strip()
+        if re.match(r'^[,;:–—-]', s):
+            issues.append(f'pontuação inicial: {s!r}')
+        if s and s[0] in '“”"\'‘’':
+            issues.append(f'aspas em volta: {s!r}')
+        if (s.startswith('(') and ')' not in s) or (s.endswith(')') and '(' not in s):
+            issues.append(f'parêntese partido: {s!r}')
+        if re.search(r'\((?:tirar|revisar|conferir)', s, re.I):
+            issues.append(f'anotação de revisão no campo: {s!r}')
+        if re.search(r',\s+[a-zà-ú]', s):
+            issues.append(f'vírgula seguida de minúscula (provável quebra de linha/lista): {s!r}')
+    return issues
+
 def check_multiword_familyname(givenname, familyname):
     """Verifica familynames com 3+ palavras (possível erro)."""
     words = familyname.split()
@@ -147,7 +178,7 @@ def main():
 
         for slug in slugs:
             articles = conn.execute(
-                'SELECT id, title, subtitle, keywords, keywords_en FROM articles WHERE seminar_slug=? ORDER BY id',
+                'SELECT id, title, subtitle, keywords, keywords_en, keywords_es FROM articles WHERE seminar_slug=? ORDER BY id',
                 (slug,)
             ).fetchall()
 
@@ -206,11 +237,14 @@ def main():
                             print(f'  BLDG {art["id"]} {field}: {b}')
                         slug_issues += len(bldg)
 
-                # Keywords numeradas
-                for kfield in ['keywords', 'keywords_en']:
+                # Keywords: numeradas e formato
+                for kfield in ['keywords', 'keywords_en', 'keywords_es']:
                     bad_kws = check_numbered_keywords(art[kfield])
                     if bad_kws:
                         print(f'  KW#  {art["id"]} {kfield}: {bad_kws}')
+                        slug_issues += 1
+                    for issue in check_keyword_format(art[kfield]):
+                        print(f'  KW!  {art["id"]} {kfield}: {issue}')
                         slug_issues += 1
 
             # Autores com familyname multi-palavra

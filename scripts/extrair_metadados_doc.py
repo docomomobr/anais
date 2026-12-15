@@ -361,6 +361,19 @@ def parse_bilingual_keywords(text):
     return _split_kw_list(pt_part), _split_kw_list(en_part)
 
 
+
+_KW_PONTAS = ' \t,;:–—-\'"“”‘’'
+
+def limpar_kw(k):
+    """Tira pontuação/aspas das pontas e anotação de revisão de um termo de palavra-chave."""
+    k = re.sub(r'\s+', ' ', k or '').strip().strip(_KW_PONTAS).strip()
+    k = re.sub(r'\s*\((?:tirar|revisar|conferir)[^)]*\)', '', k, flags=re.I).strip()
+    if k.startswith('(') and ')' not in k:
+        k = k[1:].strip()
+    if k.endswith(')') and '(' not in k:
+        k = k[:-1].strip()
+    return k.rstrip('.').strip()
+
 def _split_kw_list(text):
     """Separa uma string de keywords em lista."""
     if not text:
@@ -374,7 +387,7 @@ def _split_kw_list(text):
         kws = [text]
     result = []
     for kw in kws:
-        kw = kw.strip().rstrip('.')
+        kw = limpar_kw(kw)
         if kw and len(kw) > 1:
             result.append(kw)
     return result

@@ -484,6 +484,19 @@ KW_LABEL_RE = re.compile(
 )
 
 
+
+_KW_PONTAS = ' \t,;:–—-\'"“”‘’'
+
+def limpar_kw(k):
+    """Tira pontuação/aspas das pontas e anotação de revisão de um termo de palavra-chave."""
+    k = re.sub(r'\s+', ' ', k or '').strip().strip(_KW_PONTAS).strip()
+    k = re.sub(r'\s*\((?:tirar|revisar|conferir)[^)]*\)', '', k, flags=re.I).strip()
+    if k.startswith('(') and ')' not in k:
+        k = k[1:].strip()
+    if k.endswith(')') and '(' not in k:
+        k = k[:-1].strip()
+    return k.rstrip('.').strip()
+
 def post_process_abstract(text):
     """Limpa abstract extraído: remove keywords coladas, hifenização, quebras espúrias.
 
@@ -503,11 +516,13 @@ def post_process_abstract(text):
         if kw_text:
             # Tentar split por ; primeiro, depois por , se pouca segmentação
             if ';' in kw_text:
-                kw_list = [k.strip().rstrip('.') for k in kw_text.split(';') if k.strip()]
+                bruto = kw_text.split(';')
             elif '/' in kw_text:
-                kw_list = [k.strip().rstrip('.') for k in kw_text.split('/') if k.strip()]
+                bruto = kw_text.split('/')
             else:
-                kw_list = [k.strip().rstrip('.') for k in kw_text.split(',') if k.strip()]
+                bruto = kw_text.split(',')
+            kw_list = [limpar_kw(k) for k in bruto]
+            kw_list = [k for k in kw_list if k]
             keywords = ';'.join(kw_list)
 
     # 2. Corrigir hifenização de quebra de sílaba do PDF ("movi- mento" → "movimento")
