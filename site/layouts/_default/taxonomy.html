@@ -2,6 +2,9 @@
 {{ if eq .Data.Plural "autores" -}}
 <meta name="description" content="Artigos de {{ .Title }} nos anais dos seminários Docomomo Brasil. {{ len .Pages }} artigo{{ if gt (len .Pages) 1 }}s{{ end }}.">
 {{ else -}}
+{{/* páginas-lista de palavra-chave: navegação interna, fora do índice de busca.
+     NÃO bloquear no robots.txt: o Google precisa lê-las para ver o noindex. */}}
+<meta name="robots" content="noindex, follow">
 <meta name="description" content="Artigos sobre {{ .Title | lower }} nos anais dos seminários Docomomo Brasil. {{ len .Pages }} artigo{{ if gt (len .Pages) 1 }}s{{ end }}.">
 {{/* hreflang cruzado: declara as versões PT/EN/ES como alternativas de idioma quando o mesmo slug existe nas outras taxonomias trilíngues */}}
 {{ $trilingual := slice "palavras-chave" "keywords" "palabras-clave" -}}
