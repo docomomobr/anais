@@ -1391,3 +1391,29 @@ A pasta `~/Dropbox/docomomo/26-27/anais/` estava sem `.git` (causa não apurada;
 - 335 arquivos locais nunca versionados (backups do banco, fontes do sdbr16, scripts avulsos, `handoff.md`, `tmp/`, `revisao/sdnne10-texto-integral/`) — ficam como estão. Por isso, `git add` sempre com arquivos nomeados.
 
 Commit e push passam a sair da própria pasta do Dropbox; o clone em `/tmp` fica dispensável.
+
+### 2026-12-15 — GSC: causa da não indexação (diagnóstico pelo navegador)
+
+Acesso: conta `tesouraria.docomomobr@gmail.com` (no Chrome do `dev/navegador` ela é a `/u/3/`), propriedade de **prefixo de URL** `https://anais.docomomobrasil.com/`. A propriedade de domínio `sc-domain:anais...` e a de `publicacoes.docomomobrasil.com` não estão acessíveis nessa conta. Números do GSC de 10/12, anteriores ao deploy dos patches 1–3.
+
+Relatório de páginas: 22 indexadas, contra um pico de ~48 em 07/10, em queda contínua (`sdbr14-036` constava como indexada em 10/12 e saiu após o rastreamento de 09/12). Não indexadas: 14,9 mil, em quatro motivos:
+- "Detectada, mas não indexada": 12.305. Cresceu de ~1 mil (setembro) para 12,3 mil, com salto por volta de 16/11. Na amostra de 1.000 URLs: 690 páginas de palavra-chave, 198 de autores e 112 artigos, quase todos regionais ou do sdbr16.
+- "Rastreada, mas não indexada": 2.552. Na amostra de 1.000, 998 são artigos, quase todos nacionais (sdbr01–15).
+- "Cópia, canônica diferente": 4. "Bloqueada pelo robots.txt": 4.
+
+Rastreamento (90 dias): 20,7 mil pedidos (~230/dia), resposta média de 30 ms, 86% 200 e 14% 304; 92% atualização e 8% descoberta. Não há problema de servidor nem de orçamento bruto: o Google relê as páginas que já conhece, a maior parte de palavra-chave. Sitemap processado (última leitura 12/12, 14.874 URLs). O "Erro temporário de processamento" no campo Sitemaps da inspeção de artigos é ruído.
+
+Inspeção da home: rastreada em 07/12 (antes do patch 3), busca com êxito, indexação permitida, canônica declarada e escolhida = a própria URL. **Descarta a hipótese da consolidação do 301 para a home**: o Google escolheu a home como canônica e a recusou, provavelmente por falta de conteúdo (sem `h1` nem texto até hoje). Artigos inspecionados (`sdbr10-107`, `sdbr14-036`): mesmo quadro, com a URL antiga do OJS como "página de referência".
+
+Busca do título exato no Google (6 casos, amostra pequena):
+- Nacionais com URL antiga do OJS (`sdbr10-107`, `sdbr13-034`, `sdbr08-050`): o 1º resultado é o artigo, **com o título da página nova** ("— Anais Docomomo Brasil"), mas no endereço antigo `publicacoes.docomomobrasil.com/anais/article/view/N`, que faz 301 para a página nova. O PDF do Zenodo aparece em 2º num dos casos.
+- Sem URL antiga (`sdnne06-020`, `sdsul07-005`, `sdbr16-010`): nem o site nem o Zenodo aparecem entre os 5 primeiros.
+
+Leitura:
+1. **Nacionais sdbr01–15 (~1.420 artigos com URL do OJS):** o conteúdo está indexado, mas o Google mantém a URL antiga como representante; o GSC do `anais` conta essas páginas como não indexadas. O tráfego chega pelos 301. A hipótese da consolidação, descartada para a home, vale para os artigos nacionais.
+2. **Regionais e sdbr16 (sem URL antiga):** não são indexados nem rastreados com prioridade ("Detectada"). Este é o problema real. O Zenodo também não aparece nesses casos, então a concorrência dele não explica.
+3. A hipótese "o Zenodo vence" não se sustenta como causa principal: nos nacionais vence a URL antiga do próprio Docomomo; nos regionais, ninguém aparece.
+
+Página de artigo: ~1.220 palavras visíveis, das quais ~390 de resumo; o registro do Zenodo repete o resumo e declara `isIdenticalTo` a página do site; o PDF fica só no Zenodo (`citation_pdf_url`).
+
+O que o deploy de hoje já ataca: o rastreamento gasto em 7.595 páginas de palavra-chave (agora `noindex` e fora do sitemap) e a home sem conteúdo. Medir em 14/01 e 13/02/2027.
