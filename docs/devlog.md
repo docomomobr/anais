@@ -1507,3 +1507,11 @@ Aplicado no commit `7bf8ad43d` (CI verde, run 50443463482):
 Conferido no ar: sitemap com 3.162 URLs (3.104 artigos + 47 edições + 5 âmbitos + home + editorial + listagem de autores + 3 listagens de palavra-chave), 3.158 com `lastmod`, 48 valores distintos (antes: 5.862 URLs, 1 valor). `/autores/` e `/autores/<termo>/` seguem 200 sem `noindex`; `/editorial/` mostra 15/12/2026. O GSC ainda tem o sitemap lido em 15/12 (5.862 URLs); medir junto com a leitura de 14/01.
 
 Correções ao diagnóstico de terceiro: os backlinks Zenodo por artigo já estavam feitos desde julho–outubro de 2026 (2.907/2.907; `add_zenodo_backlinks.py`, conferido ao vivo no registro 19077925 — `isIdenticalTo` → página do artigo, âncora sem nofollow) e os links do domínio-pai para as 22 páginas de seminário foram feitos em 15/12. O relatório citava no sitemap "3.048 artigos" e "103 edições": eram 3.104 artigos, 47 edições e 2.700 termos de autor (corrigido no arquivo). Fica de pé o que o próprio diagnóstico apontou como causa-mãe: sinal externo (link de domínio novo), que nenhuma mudança técnica resolve.
+
+### 2026-12-19 — Dossiê de diagnóstico para modelo independente (Pro)
+
+Montado `tmp/dossie-seo-261219/` (não versionado) para um diagnóstico independente por outro modelo, a pedido do Danilo: inventário dos 3.104 artigos (`01-inventario-artigos.csv`, do banco) e dos 47 seminários (`02-seminarios.csv`); leituras do GSC de 19/12 (`03-indexacao`, `04-sitemap`, `05-links`, `06-desempenho`, `07-rastreamento`); 2.004 URLs de exemplo por categoria (`08`) e as 24 indexadas com título (`09`); briefing em `00-resumo.md` e o `prompt.md` do consultor.
+
+Dados novos desta leitura: links externos subiram de 3 para 6 (todos de `docomomobrasil.com`) e links internos reconhecidos pelo GSC = 0; desempenho em 3 cliques/51 impressões (só `site:`). As 24 indexadas seguem todas nacionais (sdbr14: 7; sdbr11 e sdbr10: 3 cada), nenhuma regional nem sdbr16.
+
+O prompt manda o modelo ler o dossiê e o site/repo públicos, separar home × nacionais × regionais × autores × palavras-chave, dar evidência e grau de confiança por causa, e propor plano priorizado com como medir; resultado esperado em `tmp/seo-diagnostico-pro-261219.md`. Roda em sessão separada.
