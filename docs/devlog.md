@@ -1515,3 +1515,5 @@ Montado `tmp/dossie-seo-261219/` (não versionado) para um diagnóstico independ
 Dados novos desta leitura: links externos subiram de 3 para 6 (todos de `docomomobrasil.com`) e links internos reconhecidos pelo GSC = 0; desempenho em 3 cliques/51 impressões (só `site:`). As 24 indexadas seguem todas nacionais (sdbr14: 7; sdbr11 e sdbr10: 3 cada), nenhuma regional nem sdbr16.
 
 O prompt manda o modelo ler o dossiê e o site/repo públicos, separar home × nacionais × regionais × autores × palavras-chave, dar evidência e grau de confiança por causa, e propor plano priorizado com como medir; resultado esperado em `tmp/seo-diagnostico-pro-261219.md`. Roda em sessão separada.
+
+**Pendência registrada (19/12, decisão do Danilo):** o bloco nov–dez do DOI próprio (pipeline XML Crossref a partir do `anais.db`, botão "Este sou eu", `{seminarios}`/utm no `gerar_campanha.py`, revisão do texto v2 do e-mail) e o disparo da campanha de autores ficam **parados** até a ABEC ser resolvida (aceita proceedings? anuidade?); só retomar depois do desfecho. Nenhuma dessas frentes é ativa até lá.
