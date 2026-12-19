@@ -54,6 +54,16 @@ def get_db():
     return db
 
 
+def latest_date_by_ambito(db):
+    """max(date_published) por âmbito — data estável para o lastmod das páginas-índice."""
+    out = {}
+    for r in db.execute("SELECT slug, date_published FROM seminars WHERE date_published IS NOT NULL"):
+        a = get_ambito(r['slug'])[0]
+        if r['date_published'] > out.get(a, ''):
+            out[a] = r['date_published']
+    return out
+
+
 def load_fichas():
     """Load fichas catalográficas from YAML (repeated slug/ficha pairs)."""
     if not os.path.isfile(FICHAS_PATH):
@@ -241,6 +251,9 @@ def write_article_page(outdir, article, authors, seminar, ambito_slug, ambito_no
     if article['subtitle_es']:
         lines.append(f'subtitle_es: "{yaml_escape(article["subtitle_es"])}"')
     lines.append(f'date: {seminar["date_published"]}')
+    # lastmod estável (= data da edição): sem ele o Hugo usa a mtime do arquivo,
+    # gerado no CI a cada deploy, e o sitemap declara que tudo mudou hoje.
+    lines.append(f'lastmod: {seminar["date_published"]}')
     lines.append(f'slug: {article_id}')
     # sdnne06 usou ids numéricos puros até 2026-10; alias mantém as URLs antigas vivas
     if seminar['slug'] == 'sdnne06':
@@ -812,6 +825,7 @@ def write_event_index(outdir, seminar, articles, ambito_slug, ambito_nome):
     # Use event year for date (not date_published, which may differ for post-event publications)
     event_year = seminar['year'] or seminar['date_published'][:4]
     lines.append(f'date: {event_year}-01-01')
+    lines.append(f'lastmod: {seminar["date_published"] or f"{event_year}-01-01"}')
     lines.append(f'type: evento')
     lines.append(f'slug: {slug}')
     lines.append(f'ambito: {ambito_slug}')
@@ -854,12 +868,14 @@ def write_event_index(outdir, seminar, articles, ambito_slug, ambito_nome):
 AMBITO_WEIGHT = {'brasil': 1, 'se': 2, 'nne': 3, 'sul': 4}
 
 
-def write_ambito_index(outdir, ambito_slug, ambito_nome):
+def write_ambito_index(outdir, ambito_slug, ambito_nome, lastmod=None):
     """Write _index.md for an âmbito (region)."""
     ambito_dir = os.path.join(outdir, ambito_slug)
     os.makedirs(ambito_dir, exist_ok=True)
     lines = ['---']
     lines.append(f'title: "Seminários Docomomo {ambito_nome}"')
+    if lastmod:
+        lines.append(f'lastmod: {lastmod}')
     lines.append(f'type: ambito')
     lines.append(f'ambito: {ambito_slug}')
     lines.append(f'ambito_nome: "{ambito_nome}"')
@@ -871,10 +887,12 @@ def write_ambito_index(outdir, ambito_slug, ambito_nome):
     return filepath
 
 
-def write_homepage(outdir):
+def write_homepage(outdir, lastmod=None):
     """Write top-level _index.md."""
     lines = ['---']
     lines.append('title: "Anais Docomomo Brasil"')
+    if lastmod:
+        lines.append(f'lastmod: {lastmod}')
     lines.append('type: homepage')
     lines.append('---')
     filepath = os.path.join(outdir, '_index.md')
@@ -899,8 +917,9 @@ def generate_seminar(db, slug, outdir, fichas=None):
 
     ficha = (fichas or {}).get(slug)
 
-    # Write ambito index
-    write_ambito_index(outdir, ambito_slug, ambito_nome)
+    # Write ambito index (lastmod = seminário mais recente do âmbito)
+    write_ambito_index(outdir, ambito_slug, ambito_nome,
+                       lastmod=latest_date_by_ambito(db).get(ambito_slug))
 
     # Write event index
     write_event_index(outdir, seminar, articles, ambito_slug, ambito_nome)
@@ -942,8 +961,11 @@ def main():
         # Load fichas catalográficas
         fichas = load_fichas()
 
-        # Write homepage
-        write_homepage(outdir)
+        # Write homepage (lastmod = seminário mais recente do acervo)
+        home_lastmod = db.execute(
+            "SELECT MAX(date_published) FROM seminars WHERE date_published IS NOT NULL"
+        ).fetchone()[0]
+        write_homepage(outdir, lastmod=home_lastmod)
 
         if args.all:
             slugs = [r['slug'] for r in db.execute(

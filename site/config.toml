@@ -2,7 +2,10 @@ baseURL = "https://anais.docomomobrasil.com/"
 languageCode = "pt-BR"
 title = "Anais Docomomo Brasil"
 titleCaseStyle = "none"
-enableGitInfo = true
+# Desligado: o lastmod vem do front matter (escrito por scripts/db2hugo.py com
+# data estável). Com gitinfo ligado, o Hugo usava a data do commit/mtime, que
+# no CI é a data do deploy — e o sitemap declarava as 5.862 URLs mudadas hoje.
+enableGitInfo = false
 
 [taxonomies]
   autores = "autores"

@@ -1,6 +1,7 @@
 ---
 title: "Editorial"
 slug: editorial
+lastmod: 2026-12-15
 ---
 
 <div class="author-list">

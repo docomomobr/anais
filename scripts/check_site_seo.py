@@ -23,6 +23,7 @@ import os
 import re
 import sqlite3
 import sys
+from collections import Counter
 from urllib.parse import unquote, urlparse
 
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -123,6 +124,29 @@ def checar_home(public):
     return problemas
 
 
+def checar_sitemap(public):
+    """Sitemap sem termo de autor e sem lastmod uniforme (mtime do build)."""
+    sitemap = ler(os.path.join(public, 'sitemap.xml'))
+    urls = re.findall(r'<loc>([^<]*)</loc>', sitemap)
+    problemas = []
+    autores = [u for u in urls
+               if urlparse(u).path.strip('/').startswith('autores/')
+               and urlparse(u).path.strip('/') != 'autores']
+    if autores:
+        problemas.append(
+            f'{len(autores)} páginas de termo de autor no sitemap, ex.: {autores[:MAX_EXEMPLOS]}')
+    lastmods = [m.group(1) for m in
+                re.finditer(r'<lastmod>([^<]+)</lastmod>', sitemap)]
+    if not lastmods:
+        problemas.append('sitemap sem nenhum lastmod')
+    else:
+        valor, n = Counter(lastmods).most_common(1)[0]
+        if n > len(urls) * 0.5:
+            problemas.append(
+                f'lastmod uniforme: {n} de {len(urls)} URLs com {valor} (mtime do build?)')
+    return len(urls), len(lastmods), problemas
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--public', default=os.path.join(REPO, 'site', 'public'))
@@ -154,6 +178,11 @@ def main():
     home = checar_home(a.public)
     print(f'[4] home: {"ok" if not home else "; ".join(home)}')
     falhas += home
+
+    n_urls, n_lastmod, problemas = checar_sitemap(a.public)
+    print(f'[5] sitemap: {n_urls} URLs, {n_lastmod} com lastmod'
+          f'{(" — " + "; ".join(problemas)) if problemas else " — ok"}')
+    falhas += problemas
 
     if falhas:
         print('\nFALHOU:')
