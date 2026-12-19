@@ -1485,3 +1485,11 @@ Os 19 artigos (28 campos: 17 em `keywords`, 9 em `keywords_en`, 2 em `keywords_e
 
 - `extrair_fontes_plumber.py`, `extrair_metadados_doc.py`, `extrair_metadados_en.py`: nova função `limpar_kw` em cada um — tira pontuação/aspas das pontas (` , : – -`), parêntese partido, anotação de revisão (`(tirar ...)` etc.) e ponto final; aplicada nos termos separados por `;`/`,`/`/`.
 - `check_quality.py`: `check_keyword_format` avisa em `KW!` para campo que não é lista JSON, pontuação inicial, aspas, parêntese partido, anotação de revisão e vírgula seguida de minúscula (provável quebra de linha/lista); inclui `keywords_es`.
+
+### 2026-12-19 — GSC: leitura intermediária de indexação (4 dias após os patches 1–3)
+
+- Relatório de páginas (última atualização do GSC: 13/12, antes do deploy dos patches): 24 indexadas (eram 22 em 10/12), todas páginas de artigo nacionais; nenhuma regional nem sdbr16. Não indexadas: 14,9 mil — "Detectada, mas não indexada" 12.369 (era 12.305), "Rastreada, mas não indexada" 2.484 (era 2.552), "Cópia, canônica diferente" 3 (era 4), "Bloqueada pelo robots" 2 (era 4), "Excluída pela tag noindex" 1.
+- Sitemap: última leitura 15/12, 5.862 URLs, Processado.
+- Home: rastreada em 18/12 20:08, busca com êxito, indexação permitida, canônica = a própria home; continua "Rastreada, mas não indexada".
+- Amostra de artigo regional (`sdnne10-002`): ainda "Detectada, mas não indexada", nunca rastreado. Página de palavra-chave (`/keywords/modern-heritage/`): "O Google não reconhece o URL", nunca rastreada.
+- Leitura: 4 dias depois do deploy, efeito ainda não visível no relatório (que é anterior aos patches); o Google está relendo a home, mas os regionais continuam sem rastreamento. Manter a medição de 14/01 e 13/02/2027. O `noindex` das páginas de palavra-chave ainda não aparece em massa porque essas páginas não são rastreadas; elas sairão quando o Google reprocessar.
