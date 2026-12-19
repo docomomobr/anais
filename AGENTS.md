@@ -164,10 +164,12 @@ Regras completas em [`docs/regras_dados.md`](docs/regras_dados.md).
 - [ ] DNS: CNAME `livros.docomomobrasil.com` (pendente criação no provedor)
 - [ ] SEO/indexação: JSON-LD `ScholarlyArticle` e metas `citation_*` JÁ existem em todas as páginas de
   artigo — não recriar. Patches 1–3 de 15/12/2026 (palavras-chave PT e links internos; `noindex` +
-  sitemap; página inicial) NO AR desde 15/12; texto da home aprovado pelo Danilo. Pendente:
+  sitemap; página inicial) NO AR desde 15/12; texto da home aprovado pelo Danilo. Em 19/12: sitemap
+  com `lastmod` estável (48 valores distintos no lugar de um) e termos de autor fora dele (3.162 URLs);
+  trava [5] em `check_site_seo.py`. Pendente:
   patch 4 (texto integral sdnne10, NÃO aplicar até a leitura; guardado em
   `revisao/sdnne10-texto-integral/`). Estado em `handoff.md`; registro em
-  `docs/devlog.md` (2026-12-15).
+  `docs/devlog.md` (2026-12-15 e 2026-12-19).
 - [x] Git: esta pasta do Dropbox voltou a ser o repositório `docomomobr/anais` (15/12/2026; antes
   estava sem `.git`, causa não apurada). `site/public/` não é mais versionado: o CI gera o site.
   Ficam fora do repositório, de propósito, backups do banco, `handoff.md`, `tmp/` e material local.

@@ -1493,3 +1493,17 @@ Os 19 artigos (28 campos: 17 em `keywords`, 9 em `keywords_en`, 2 em `keywords_e
 - Home: rastreada em 18/12 20:08, busca com êxito, indexação permitida, canônica = a própria home; continua "Rastreada, mas não indexada".
 - Amostra de artigo regional (`sdnne10-002`): ainda "Detectada, mas não indexada", nunca rastreado. Página de palavra-chave (`/keywords/modern-heritage/`): "O Google não reconhece o URL", nunca rastreada.
 - Leitura: 4 dias depois do deploy, efeito ainda não visível no relatório (que é anterior aos patches); o Google está relendo a home, mas os regionais continuam sem rastreamento. Manter a medição de 14/01 e 13/02/2027. O `noindex` das páginas de palavra-chave ainda não aparece em massa porque essas páginas não são rastreadas; elas sairão quando o Google reprocessar.
+
+### 2026-12-19 — Sitemap: lastmod estável e termos de autor fora; trava no CI
+
+Dois defeitos do sitemap, apontados no diagnóstico de terceiro (`tmp/seo-diagnostico-pro-261219.md`, não versionado) e confirmados por script: as 5.862 URLs tinham **um único `lastmod`** (mtime dos arquivos gerados no CI, isto é, o horário do deploy) porque `db2hugo.py` não gravava `lastmod` e `enableGitInfo = true` fazia o Hugo usar a data do commit/mtime em vez do front matter; e o sitemap carregava 2.700 termos de autor, páginas finas em volume.
+
+Aplicado no commit `7bf8ad43d` (CI verde, run 50443463482):
+
+- **`lastmod` estável:** `scripts/db2hugo.py` grava `lastmod` no front matter — artigos = `date_published` do seminário; edições = `date_published` (antes o `date` delas era só o ano); páginas de âmbito = seminário mais recente do âmbito; home = seminário mais recente do acervo. `site/content/editorial/index.md` ganhou `lastmod: 2026-12-15`. `site/config.toml`: `enableGitInfo = false` (com gitinfo ligado, ele sobrescreve o `lastmod` do front matter — testado). `_default/single.html` passou a mostrar "Atualizado pela última vez" quando há `lastmod` no front matter (antes só com GitInfo; o editorial é o único uso). O sitemap emite data `YYYY-MM-DD`.
+- **Termos de autor fora do sitemap:** `site/layouts/sitemap.xml` exclui `/autores/<termo>/` (2.700 URLs). Continuam indexáveis e com `follow` (decisão de 07/10 mantida), acessíveis por links internos; a listagem `/autores/` ficou. As 3 listagens de palavra-chave que ficam saem sem `<lastmod>` (não têm data própria).
+- **Trava:** `scripts/check_site_seo.py` ganhou o item [5] — falha o deploy se voltar termo de autor no sitemap ou `lastmod` único em mais de 50% das URLs.
+
+Conferido no ar: sitemap com 3.162 URLs (3.104 artigos + 47 edições + 5 âmbitos + home + editorial + listagem de autores + 3 listagens de palavra-chave), 3.158 com `lastmod`, 48 valores distintos (antes: 5.862 URLs, 1 valor). `/autores/` e `/autores/<termo>/` seguem 200 sem `noindex`; `/editorial/` mostra 15/12/2026. O GSC ainda tem o sitemap lido em 15/12 (5.862 URLs); medir junto com a leitura de 14/01.
+
+Correções ao diagnóstico de terceiro: os backlinks Zenodo por artigo já estavam feitos desde julho–outubro de 2026 (2.907/2.907; `add_zenodo_backlinks.py`, conferido ao vivo no registro 19077925 — `isIdenticalTo` → página do artigo, âncora sem nofollow) e os links do domínio-pai para as 22 páginas de seminário foram feitos em 15/12. O relatório citava no sitemap "3.048 artigos" e "103 edições": eram 3.104 artigos, 47 edições e 2.700 termos de autor (corrigido no arquivo). Fica de pé o que o próprio diagnóstico apontou como causa-mãe: sinal externo (link de domínio novo), que nenhuma mudança técnica resolve.
