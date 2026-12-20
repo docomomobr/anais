@@ -29,5 +29,5 @@ Resolvidos por tema/autor/edição:
 - `wp-content/uploads/2018/04/O-Moderno-no-Rio-do-Risco-ao-Risco.pdf#page=235` → `sdrj04-015` (Paulo Jardim, 4º Seminário Rio, 2017, p. 235-256).
 - `seminario 10 pdfs/ST_07.pdf` → `sdbr10-119` ("Entre paradigmas: Instituto Central de Ciências da UnB", Christine Ramos Mahler, X Seminário, 2013). O PDF foi recuperado do Wayback e incorporado ao acervo em 20/12/2026.
 
-Estado em 20/12/2026: **pt feito** (73 páginas editadas; ver `edicoes-pt-261220.tsv`); **es e en pendentes**.
+Estado em 20/12/2026: **pt feito** (73 páginas editadas; ver `edicoes-pt-261220.tsv`) e **en feito** (3 páginas, 4 links; ver `log-edicoes-es-en-261220.txt`); **es pendente** (11 páginas; a conta não está autoconfirmada em es.wikipedia e a API pede captcha).
 Proposta na Esplanada publicada em 20/12/2026, aguardando discussão.
