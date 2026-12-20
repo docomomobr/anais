@@ -1,0 +1,21 @@
+<noinclude>{{Voltar}}[[Categoria:!Esplanada/propostas/dezembro de 2026|Substituição de links quebrados de docomomo.org.br (20dez2026)]]</noinclude>
+Proponho a substituição de links externos quebrados para o domínio docomomo.org.br em artigos de arquitetura.
+
+=== Contexto ===
+O domínio docomomo.org.br foi o site do Docomomo Brasil de 2007 a 2022. Em 18 de novembro de 2023 foi registrado por terceiro sem relação com a entidade; expirou em 18 de novembro de 2026 e está inativo no registro.br. Cerca de 96 links em 87 artigos da Wikipédia (73 em português, 11 em espanhol e 3 em inglês) ainda apontam para PDFs de artigos dos anais hospedados nesse domínio antigo, hoje inexistente. Os textos estão no acervo atual, em https://anais.docomomobrasil.com, com DOI no Zenodo.
+
+Declaro conflito de interesses: sou editor dos Anais do Docomomo Brasil. Por isso trago a proposta antes de editar.
+
+=== Proposta ===
+Substituir cada link antigo de PDF por um dos dois destinos, conforme o caso:
+* a página do artigo em https://anais.docomomobrasil.com, com o DOI do Zenodo no campo <code>doi=</code> do módulo de citação (ou na própria referência), quando houver;
+* quando não houver artigo correspondente no acervo, manter o texto e marcar o link morto com o arquivo do Wayback (<code>arquivourl</code> e <code>urlmorta=usurped</code>), em vez de apontar para o domínio inativo.
+
+O acervo tem as páginas dos artigos com título, autoria, resumo, referências e link para o PDF; trocar o PDF antigo pela página do artigo evita o domínio usurpado e mantém a referência verificável. Onde o link antigo já foi substituído, nada é alterado.
+
+A lista completa com páginas, URL antiga, URL nova e DOI está em [[Usuário:Daniloarq/Lista links docomomo]] (78 links em 73 páginas em português). As versões em espanhol e inglês serão tratadas nas respectivas wikis, com pedido de edição nas páginas de discussão.
+
+=== Pedido ===
+Avaliação da proposta e, se houver concordância, autorização para aplicar em lotes pequenos (uma página por edição), com resumo explícito do tipo: "Link quebrado: docomomo.org.br não pertence mais ao Docomomo Brasil; substitui PDF antigo pela página do artigo nos anais (DOI …)". Fico à disposição para ajustar o formato ou o destino dos links.
+
+[[Usuário:Daniloarq|Daniloarq]] ([[Usuário Discussão:Daniloarq|discussão]]) ~~~~

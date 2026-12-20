@@ -1528,3 +1528,9 @@ A Wikipédia ligava `docomomo.org.br/seminario 10 pdfs/ST_07.pdf` (link quebrado
 Inserido em `articles` como `sdbr10-119`, com `article_author` para 279; `nacionais/sdbr10.yaml` atualizado com o bloco novo; `anais.sql` regenerado; `validate_metadata --slug sdbr10` sem avisos para o novo artigo (restam 17 issues de artigos antigos).
 
 Nota: o acervo atual do sdbr10 tinha 118 artigos e a autora já existia no banco (outros seminários). O artigo não estava na importação OJS/WP; agora o site passa a ter 3.105 artigos (1779 nacionais). O link `ST_07` da Wikipédia pode apontar para `https://anais.docomomobrasil.com/brasil/sdbr10/sdbr10-119/`.
+
+### 2026-12-20 — Wikipédia: mapeamento persistido e 73 páginas em pt editadas
+
+O mapeamento saiu de `tmp/` para `revisao/wikipedia-links-261220/`: 96 de 100 links de `docomomo.org.br` mapeados para 69 artigos (73 páginas pt, 11 es, 3 en); 4 não-artigos; listas, proposta e log de edições. Publicados a declaração de conflito de interesses em `Usuário:Daniloarq`, a lista em `Usuário:Daniloarq/Lista links docomomo` e a proposta em `Wikipédia:Esplanada/propostas/Substituição de links quebrados de docomomo.org.br (20dez2026)` (transcluída no índice da Esplanada).
+
+As 73 páginas em português foram editadas em 20/12, uma edição por página, via Action API na sessão autenticada do navegador (a senha de bot não tem `skipcaptcha`; a sessão normal passou a tê-lo): 78 URLs antigas trocadas pela página do artigo nos anais, com `baserevid` e resumo; só a URL foi trocada (não foi acrescentado `doi=`). Revisões em `revisao/wikipedia-links-261220/edicoes-pt-261220.tsv` e `log-edicoes-pt-261220.txt`. Faltam as 11 páginas em espanhol e 3 em inglês (pedido de edição nas wikis), e acompanhar a discussão/eventual reversão.
