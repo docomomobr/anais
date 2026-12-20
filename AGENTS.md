@@ -176,6 +176,13 @@ Regras completas em [`docs/regras_dados.md`](docs/regras_dados.md).
 
 ---
 
+### Wikipédia (20/12/2026)
+
+- [x] Links quebrados para `docomomo.org.br`: mapeamento em `revisao/wikipedia-links-261220/` (96 de 100 links → 69 artigos; 4 não-artigos). Editadas as 73 páginas em pt do mapeamento + `Edifício Jorge Machado Moreira` (74 páginas; só URL, sem DOI), e as 3 páginas em en (4 links). Em es, 11 páginas de discussão com `{{Solicitud de edición}}` pedindo a troca; artigos aguardam editores locais. Proposta na Esplanada em 20/12/2026.
+- [ ] Acompanhar a proposta na Esplanada e a resposta aos pedidos em es; eventual reversão das edições em pt/en.
+- [ ] `sdbr10-119` ("Entre paradigmas: Instituto Central de Ciências da UnB", Christine Ramos Mahler) incorporado em 20/12/2026 a partir do PDF do Wayback: `anais.db`, `nacionais/sdbr10.yaml`, `anais.sql` → 3.105 artigos (1.779 nacionais). `.zenodo.json` e `README.md` ficam defasados até `python3 scripts/numeros_acervo.py --write` + release no próximo seminário.
+- [ ] Incorporar `sdsp10` (10º Seminário Docomomo SP, 57 trabalhos; página e links no `todo.md`); pedir editáveis ao Núcleo Docomomo SP (só PDF até agora).
+
 ## Referências complementares
 
 - Devlog (registro cronológico): [`docs/devlog.md`](docs/devlog.md)

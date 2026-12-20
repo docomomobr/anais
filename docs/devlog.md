@@ -1538,3 +1538,9 @@ As 73 páginas em português foram editadas em 20/12, uma edição por página, 
 Correção de 20/12: a proposta dizia usar `doi=` do Zenodo nas citações; por orientação do Danilo isso foi retirado (o DOI levaria o leitor ao Zenodo; o link deve apontar para a página do artigo nos anais). Proposta editada na Wikipédia (`revid 73766161`). As 3 páginas em en foram editadas com sucesso (`log-edicoes-es-en-261220.txt`); as 11 em es falharam por hCaptcha/rate limit porque a conta não está autoconfirmada em es.wikipedia — ficam para pedido de edição nas páginas de discussão.
 
 Pedidos de edição em espanhol: 11 páginas de discussão criadas/editadas com `{{Solicitud de edición}}` (revisões em `revisao/wikipedia-links-261220/log-pedidos-es-261220.txt`), sem DOI do Zenodo; as edições dos artigos em es ficam aguardando resposta (a conta não está autoconfirmada lá e a API pede captcha; pela interface os pedidos foram salvos).
+
+### 2026-12-20 — Frente Wikipédia consolidada; notas de acervo
+
+Wikipédia: pt (73 páginas do mapeamento + Edifício Jorge Machado Moreira = 74) e en (3 páginas, 4 links) editadas; es com 11 pedidos nas páginas de discussão. Proposta na Esplanada e declaração de COI publicadas; uso de DOI do Zenodo retirado da proposta e das edições. Tudo registrado em `revisao/wikipedia-links-261220/`.
+
+Acervo: `sdbr10-119` incorporado em 20/12 (3.105 artigos; `.zenodo.json`/README defasados até o próximo seminário). `sdsp10` (10º Seminário Docomomo SP, 57 trabalhos) registrado no `todo.md`; só PDF, editaráveis a pedir ao Núcleo.
