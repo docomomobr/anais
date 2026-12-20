@@ -1,56 +1,20 @@
 {
   "slug": "sdbr10",
-  "date": "2026-03-14",
-  "total_articles": 118,
+  "date": "2026-12-20",
+  "total_articles": 119,
   "profile": {
-    "total": 118,
+    "total": 119,
     "locale_es": 14,
-    "abstract": 116,
-    "abstract_en": 115,
-    "abstract_es": 4,
+    "abstract": 107,
+    "abstract_en": 116,
+    "abstract_es": 14,
     "keywords": 112,
     "keywords_en": 114,
-    "keywords_es": 13,
-    "references_": 113
+    "keywords_es": 14,
+    "references_": 114
   },
   "auto_fixed": [],
   "issues": [
-    {
-      "check": "A04",
-      "article_id": "sdbr10-007",
-      "field": "abstract_es",
-      "severity": "warning",
-      "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-007",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A04",
-      "article_id": "sdbr10-011",
-      "field": "abstract_es",
-      "severity": "warning",
-      "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-011",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
     {
       "check": "A01",
       "article_id": "sdbr10-014",
@@ -68,6 +32,15 @@
       "auto_fixable": false,
       "detail": "Marcador \"Keywords\" encontrado no fontes/ mas keywords_en vazio",
       "suggestion": "Rodar extrair_metadados_en.py --force ou extrair manualmente"
+    },
+    {
+      "check": "A33",
+      "article_id": "sdbr10-016",
+      "field": "abstract",
+      "severity": "warning",
+      "auto_fixable": false,
+      "detail": "abstract truncado vs plumber (DB=1188 plumber=3511 ratio=0.34)",
+      "suggestion": "Re-extrair abstract do plumber"
     },
     {
       "check": "A01",
@@ -97,22 +70,13 @@
       "suggestion": "Extrair abstract_en do fontes/ ou do PDF"
     },
     {
-      "check": "A04",
-      "article_id": "sdbr10-034",
-      "field": "abstract_es",
+      "check": "A33",
+      "article_id": "sdbr10-026",
+      "field": "abstract",
       "severity": "warning",
       "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-034",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
+      "detail": "abstract truncado vs plumber (DB=1456 plumber=2027 ratio=0.72)",
+      "suggestion": "Re-extrair abstract do plumber"
     },
     {
       "check": "A02",
@@ -124,42 +88,6 @@
       "suggestion": "Extrair abstract_en do fontes/ ou do PDF"
     },
     {
-      "check": "A04",
-      "article_id": "sdbr10-047",
-      "field": "abstract_es",
-      "severity": "warning",
-      "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-047",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A04",
-      "article_id": "sdbr10-049",
-      "field": "abstract_es",
-      "severity": "warning",
-      "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-049",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
       "check": "A02",
       "article_id": "sdbr10-051",
       "field": "abstract_en",
@@ -167,42 +95,6 @@
       "auto_fixable": false,
       "detail": "keywords_en presente mas abstract_en faltando",
       "suggestion": "Extrair abstract_en do fontes/ ou do PDF"
-    },
-    {
-      "check": "A04",
-      "article_id": "sdbr10-052",
-      "field": "abstract_es",
-      "severity": "warning",
-      "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-052",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A04",
-      "article_id": "sdbr10-077",
-      "field": "abstract_es",
-      "severity": "warning",
-      "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-077",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
     },
     {
       "check": "A01",
@@ -223,35 +115,26 @@
       "suggestion": "Rodar extrair_metadados_en.py --force ou extrair manualmente"
     },
     {
-      "check": "A09",
-      "article_id": "sdbr10-096",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A04",
-      "article_id": "sdbr10-097",
-      "field": "abstract_es",
+      "check": "A14",
+      "article_id": "sdbr10-083",
+      "field": "abstract",
       "severity": "warning",
       "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-097",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
+      "detail": "abstract: contém header de conferência (\"seminário docomomo\")",
+      "suggestion": "Verificar e limpar o abstract"
     },
     {
       "check": "A01",
       "article_id": "sdbr10-100",
+      "field": "keywords_en",
+      "severity": "warning",
+      "auto_fixable": false,
+      "detail": "abstract_en presente mas keywords_en faltando",
+      "suggestion": "Extrair keywords_en do fontes/ ou do PDF"
+    },
+    {
+      "check": "A01",
+      "article_id": "sdbr10-102",
       "field": "keywords_en",
       "severity": "warning",
       "auto_fixable": false,
@@ -266,24 +149,6 @@
       "auto_fixable": false,
       "detail": "abstract: contém template de formulário (\"máximo de\")",
       "suggestion": "Verificar e limpar o abstract"
-    },
-    {
-      "check": "A04",
-      "article_id": "sdbr10-113",
-      "field": "abstract_es",
-      "severity": "warning",
-      "auto_fixable": false,
-      "detail": "keywords_es presente mas abstract_es faltando",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
-    },
-    {
-      "check": "A09",
-      "article_id": "sdbr10-113",
-      "field": "abstract_es",
-      "severity": "info",
-      "auto_fixable": false,
-      "detail": "Marcador \"Resumen\" encontrado no fontes/ mas abstract_es vazio",
-      "suggestion": "Extrair abstract_es do fontes/ ou do PDF"
     },
     {
       "check": "A11",
@@ -307,6 +172,13 @@
     }
   ],
   "category_b_candidates": [
+    {
+      "article_id": "sdbr10-083",
+      "checks_flagged": [
+        "A14"
+      ],
+      "reason": "abstract: contém header de conferência (\"seminário docomomo\")"
+    },
     {
       "article_id": "sdbr10-106",
       "checks_flagged": [

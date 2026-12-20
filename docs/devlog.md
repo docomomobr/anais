@@ -1517,3 +1517,14 @@ Dados novos desta leitura: links externos subiram de 3 para 6 (todos de `docomom
 O prompt manda o modelo ler o dossiê e o site/repo públicos, separar home × nacionais × regionais × autores × palavras-chave, dar evidência e grau de confiança por causa, e propor plano priorizado com como medir; resultado esperado em `tmp/seo-diagnostico-pro-261219.md`. Roda em sessão separada.
 
 **Pendência registrada (19/12, decisão do Danilo):** o bloco nov–dez do DOI próprio (pipeline XML Crossref a partir do `anais.db`, botão "Este sou eu", `{seminarios}`/utm no `gerar_campanha.py`, revisão do texto v2 do e-mail) e o disparo da campanha de autores ficam **parados** até a ABEC ser resolvida (aceita proceedings? anuidade?); só retomar depois do desfecho. Nenhuma dessas frentes é ativa até lá.
+
+### 2026-12-20 — sdbr10-119: artigo de Christine Ramos Mahler incorporado (vindo do Wayback)
+
+A Wikipédia ligava `docomomo.org.br/seminario 10 pdfs/ST_07.pdf` (link quebrado) ao artigo "Entre paradigmas: Instituto Central de Ciências da UnB", de Christine Ramos Mahler, X Seminário Docomomo Brasil (Curitiba, 2013). O artigo não existia no `anais.db`/site; foi recuperado o PDF do Wayback (`20160303182736`), conferido (título, autora, evento), copiado para `nacionais/sdbr10/pdfs/sdbr10-119.pdf` e extraído pelo pipeline:
+- `pdftotext` → `nacionais/sdbr10/fontes/sdbr10-119.txt`;
+- `extrair_fontes_plumber.py --slug sdbr10 --article sdbr10-119` → `fontes_plumber/sdbr10-119.jsonl` (205 blocos);
+- título, autora (Christine Ramos Mahler, autora 279, UFG), abstract PT/EN, keywords PT/EN (Brutalismo/Megaestrutura/Campus; Brutalism/Mega structure/Campus), 24 referências e páginas 1-20 extraídos do PDF/plumber por `post_process_abstract` e conferidos à mão;
+- seção atribuída pela programação do X Seminário (`Programa_das_sessoes_XDOCOMOMO_Brasil.pdf`, sessão 17): "Brutalismo em Brasília: passado e presente (I)" (seção 236).
+Inserido em `articles` como `sdbr10-119`, com `article_author` para 279; `nacionais/sdbr10.yaml` atualizado com o bloco novo; `anais.sql` regenerado; `validate_metadata --slug sdbr10` sem avisos para o novo artigo (restam 17 issues de artigos antigos).
+
+Nota: o acervo atual do sdbr10 tinha 118 artigos e a autora já existia no banco (outros seminários). O artigo não estava na importação OJS/WP; agora o site passa a ter 3.105 artigos (1779 nacionais). O link `ST_07` da Wikipédia pode apontar para `https://anais.docomomobrasil.com/brasil/sdbr10/sdbr10-119/`.
