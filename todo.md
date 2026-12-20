@@ -5,7 +5,7 @@ Acervo e indexação do site no Google. Regras em AGENTS.md; estado em handoff.m
 ## acervo
 
 - [ ] incorporar os anais do sdrj05
-- [ ] incorporar os anais do sdsp10
+- [ ] incorporar os anais do sdsp10 — **10º Seminário Docomomo São Paulo** (IAB-SP, 12–15/08/2026), tema "Patrimônio moderno: tensões, permanências e desafios éticos de sua preservação". Página do seminário: https://www.nucleodocomomosp.com.br/10º-seminário-sp ; trabalhos aprovados: https://nucleodocomomosp.wixsite.com/10docomomosp/cópia-programação ; Caderno de resumos: https://www.nucleodocomomosp.com.br/_files/ugd/e5628e_7042f54b4e4d44aca09c791fd5595d72.pdf ; Anais (Google Drive): https://drive.google.com/file/d/1wpRz62i4AmphpG6KQthlIoTtdlcUzoD7/view . São **57 trabalhos** aprovados distintos (31 para apresentação e publicação + 26 para publicação, conferido na página de trabalhos aprovados; 57 títulos únicos). O Núcleo não enviou os arquivos editáveis; Danilo vai pedir (docx/odt). Só PDF até agora.
 
 ## diagnóstico de 2026-12-15 (após o deploy dos patches 1–3)
 
