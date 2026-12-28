@@ -7,7 +7,7 @@
 
 set -euo pipefail
 BASE_URL="https://docomomo.ojs.com.br/index.php/ojs"
-XML_DIR="${1:-/home/danilomacedo/Dropbox/docomomo/26-27/anais/xml_test}"
+XML_DIR="${1:-/home/danilomacedo/nc/docomomo/26-27/anais/antigo/ojs/xml_test}"
 COOKIES="/tmp/ojs_test_import_cookies.txt"
 LOG="/tmp/ojs_test_import.log"
 

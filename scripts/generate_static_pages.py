@@ -257,7 +257,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--base-url', default='/anais',
                        help='Base URL for the journal (default: /anais)')
-    parser.add_argument('--outdir', default=os.path.join(BASE_DIR, 'paginas_estaticas'),
+    parser.add_argument('--outdir', default=os.path.join(BASE_DIR, 'antigo', 'ojs', 'paginas_estaticas'),
                        help='Output directory')
     parser.add_argument('--cover-map',
                        help='JSON file mapping slug → cover image URL')

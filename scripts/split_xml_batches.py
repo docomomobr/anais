@@ -20,7 +20,7 @@ import re
 import sys
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-XML_DIR = os.path.join(BASE_DIR, 'xml_test')
+XML_DIR = os.path.join(BASE_DIR, 'antigo', 'ojs', 'xml_test')
 OUT_DIR = os.path.join(XML_DIR, 'split')
 
 # Only regional seminars — NEVER nationals

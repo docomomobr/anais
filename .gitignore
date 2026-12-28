@@ -66,3 +66,12 @@ site/public/
 
 # Números do acervo: gerado do anais.db por scripts/numeros_acervo.py (o CI gera antes do build)
 site/data/acervo.json
+
+# Local de propósito (não versionar): estado, temporários, antigo e caixa de entrada
+handoff.md
+tmp/
+*.db.backup*
+antigo/*
+!antigo/README.md
+_in/*
+!_in/leiame.md

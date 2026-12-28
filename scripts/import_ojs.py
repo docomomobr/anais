@@ -801,7 +801,7 @@ def main():
     args = parser.parse_args()
 
     env = ENVS[args.env]
-    xml_dir = args.xml_dir or os.path.join(BASE_DIR, 'xml_test')
+    xml_dir = args.xml_dir or os.path.join(BASE_DIR, 'antigo', 'ojs', 'xml_test')
 
     # Contagens esperadas do banco
     db_path = os.path.join(BASE_DIR, 'anais.db')

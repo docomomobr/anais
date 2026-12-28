@@ -588,7 +588,7 @@ def main():
 
     # Default output dir
     if args.outdir is None:
-        args.outdir = os.path.join(BASE_DIR, 'xml_prod' if args.with_pdf else 'xml_test')
+        args.outdir = os.path.join(BASE_DIR, 'antigo', 'ojs', 'xml_prod' if args.with_pdf else 'xml_test')
 
     # Create output dir
     os.makedirs(args.outdir, exist_ok=True)

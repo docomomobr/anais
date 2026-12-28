@@ -30,7 +30,7 @@ import time
 import requests
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SPLIT_DIR = os.path.join(BASE_DIR, 'xml_test', 'split')
+SPLIT_DIR = os.path.join(BASE_DIR, 'antigo', 'ojs', 'xml_test', 'split')
 
 ENVS = {
     'test': {

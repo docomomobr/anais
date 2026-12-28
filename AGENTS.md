@@ -18,6 +18,10 @@ Tabela completa: [`docs/seminarios_revisados.md`](docs/seminarios_revisados.md)
 
 ## Regras de ouro
 
+### Caixa de entrada (`_in/`)
+
+`_in/` é a caixa de entrada do projeto: material novo que chega sem destino definido entra aqui com o nome original. Toda passagem processa e esvazia a pasta — cada item é identificado, encaminhado à pasta canônica (ver `_in/leiame.md`) e só fica o `leiame.md`. O `_in/` nunca vira depósito.
+
 ### Listas de revisão do usuário
 
 Quando o usuário fornece `revisao/{slug}-rev.md`:
@@ -85,6 +89,9 @@ anais/
 ├── docs/                # Documentação técnica
 ├── revisao/             # Revisão humana (runners, fichas, rev.md)
 ├── site/                # Site Hugo
+├── _in/                 # Entrada a triar: processar e esvaziar sempre
+├── tmp/                 # Rascunho descartável (ignorado)
+├── antigo/              # Material parado (OJS, backups, logs antigos; ignorado)
 ├── anais.db             # Banco SQLite (gitignored)
 └── anais.sql            # Dump textual do banco (versionado)
 ```
