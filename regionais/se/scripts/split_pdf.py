@@ -59,11 +59,21 @@ def split_pdf(yaml_path, pdf_source, output_dir, keep_compiled=True):
         output_pdf = os.path.join(output_dir, f'{art_id}.pdf')
 
         try:
-            subprocess.run([
-                'qpdf', pdf_source,
-                '--pages', '.', f'{start}-{end}', '--',
-                output_pdf
-            ], check=True, capture_output=True)
+            if shutil.which('qpdf'):
+                subprocess.run([
+                    'qpdf', pdf_source,
+                    '--pages', '.', f'{start}-{end}', '--',
+                    output_pdf
+                ], check=True, capture_output=True)
+            else:
+                # Fallback sem qpdf (máquina sem o pacote): pypdf
+                from pypdf import PdfReader, PdfWriter
+                reader = PdfReader(pdf_source)
+                writer = PdfWriter()
+                for pno in range(start, min(end, total_pages) + 1):
+                    writer.add_page(reader.pages[pno - 1])
+                with open(output_pdf, 'wb') as fh:
+                    writer.write(fh)
 
             size_kb = os.path.getsize(output_pdf) / 1024
             if size_kb < 5:

@@ -123,6 +123,10 @@ def normalize_article(art, seminar_slug):
     """Normaliza campos de um artigo para o formato canônico."""
     title = get_field(art, 'title', 'titulo')
     subtitle = get_field(art, 'subtitle', 'subtitulo')
+    title_en = get_field(art, 'title_en')
+    subtitle_en = get_field(art, 'subtitle_en')
+    title_es = get_field(art, 'title_es')
+    subtitle_es = get_field(art, 'subtitle_es')
     section = get_field(art, 'section', 'secao')
     abstract = get_field(art, 'abstract', 'resumo')
     abstract_en = get_field(art, 'abstract_en', 'resumo_en')
@@ -143,6 +147,10 @@ def normalize_article(art, seminar_slug):
         'id': art_id,
         'title': title,
         'subtitle': subtitle,
+        'title_en': title_en,
+        'subtitle_en': subtitle_en,
+        'title_es': title_es,
+        'subtitle_es': subtitle_es,
         'section': section,
         'locale': art.get('locale', 'pt-BR'),
         'pages': str(pages) if pages else None,
@@ -332,12 +340,14 @@ def main():
                 try:
                     cur.execute('''
                         INSERT INTO articles
-                        (id, seminar_slug, section_id, title, subtitle, locale,
+                        (id, seminar_slug, section_id, title, subtitle,
+                         title_en, subtitle_en, title_es, subtitle_es, locale,
                          pages, pages_count, file, abstract, abstract_en, abstract_es,
                          keywords, keywords_en, keywords_es, references_, ojs_id, doi)
-                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     ''', (
                         art_id, slug, section_id, art['title'], art['subtitle'],
+                        art['title_en'], art['subtitle_en'], art['title_es'], art['subtitle_es'],
                         art['locale'], art['pages'], art['pages_count'], art['file'],
                         art['abstract'], art['abstract_en'], art['abstract_es'],
                         art['keywords'], art['keywords_en'], art['keywords_es'],

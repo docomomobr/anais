@@ -1,0 +1,1886 @@
+{
+  "slug": "sdsp10",
+  "date": "2026-12-28",
+  "total_articles": 56,
+  "profile": {
+    "total": 56,
+    "locale_es": 0,
+    "abstract": 56,
+    "abstract_en": 56,
+    "abstract_es": 56,
+    "keywords": 56,
+    "keywords_en": 56,
+    "keywords_es": 56,
+    "references_": 56
+  },
+  "auto_fixed": [],
+  "issues": [
+    {
+      "check": "A11",
+      "article_id": "sdsp10-001",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 8,
+      "detail": "Ref muito longa (633 chars), possível concatenação: \"FERRARI, Camila. Projetos de habitação popular como projetos de cidade moderna: ...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-001",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 13,
+      "detail": "Ref muito longa (1299 chars), possível concatenação: \"RIEGL, Alois. O culto moderno dos monumentos: a sua essência e a sua génese. Tra...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-001",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE MEMORY OF THE PROJECT...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-001",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE ROLE OF DOCUMENTARY ARCHIVES IN THE PRESERVATION OF MODE...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-002",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 4,
+      "detail": "Ref muito longa (765 chars), possível concatenação: \"LUCATELLI, L.; ALMEIDA, M. F. Preservação do patrimônio moderno, os conselhos mu...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-002",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 4,
+      "detail": "Possível não-referência: \"LUCATELLI, L.; ALMEIDA, M. F. Preservação do patrimônio moderno, os conselhos mu...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-002",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"BETWEEN THE PROJECT AND THE VOID...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-002",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"MODERN RESIDENCES IN ARARAQUARA...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-003",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"BETWEEN PRESERVATION AND TRANSFORMATION...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-003",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"PATRIMONIALIZATION AND CONTEMPORARY CHALLENGES OF MODERN COL...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-004",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 8,
+      "detail": "Ref muito longa (1169 chars), possível concatenação: \"RAFFAINI, Patrícia Tavares. Esculpindo a cultura na forma Brasil: o Departamento...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-004",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"HERITADE PROTECTION INSTRUMENTS AND THE HERITAGE VALUES...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-004",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE MÁRIO DE ANDRADE LIBRARY IN SÃO PAULO...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-005",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"INVENTORY OF THE MODERNS...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-005",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE ARCHITECTURE OF SANTOS...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-006",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Ref muito longa (844 chars), possível concatenação: \"SECRETARIA DA EDUCAÇÃO DO ESTADO DE SÃO PAULO (SEDUC-SP). A Secretaria. São Paul...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-006",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 4,
+      "detail": "Ref muito longa (2343 chars), possível concatenação: \"ALVES, André Augusto de Almeida. Cinquenta anos depois: a atuação do Ipesp e dos...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-006",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE UTINGA GYMNASIUM...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-006",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE ARCHITECTURE OF THE POSSIBLE IN SAFEGUARDING SCHOOL HERI...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-007",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 16,
+      "detail": "Possível não-referência: \"VILLAÇA, Flávio. Espaço intraurbano no Brasil. São Paulo: Studio Nobel/FAPESP/Li...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-007",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"START OF RESIDENTIAL VERTICALIZATION IN MACEIÓ...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-007",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE PARTNERSHIP BETWEEN CONSTRUTORA GAMA AND ARCHITECT ERNES...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-008",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"MODERN HERITAGE IN TRANSFORMATION...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-008",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"REAL ESTATE PRESSURE, VERTICALIZATION BY REPLACEMENT, AND TH...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-009",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Ref muito longa (1223 chars), possível concatenação: \"ABNT. Organização e digitização da informação sobre edifícios e obras de engenha...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-009",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 9,
+      "detail": "Ref muito longa (1002 chars), possível concatenação: \"FREIRE, G; VIEIRA, M; MESQUITA, E. HBIM protocol for supporting the management a...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-009",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 19,
+      "detail": "Ref muito longa (585 chars), possível concatenação: \"PINTI, Lidia; CODINHOTO, Ricardo; BONELLI, Serena. A Review of Building Informat...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-009",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"POTENTIAL OF HBIM-CAFM INTEGRATION IN OPERATION AND MAINTENA...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-011",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 5,
+      "detail": "Ref muito longa (655 chars), possível concatenação: \"CAMARGO, Mônica Junqueira de. Residências modernas: Patrimônio ameaçado. In: Ana...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-011",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 20,
+      "detail": "Ref muito longa (703 chars), possível concatenação: \"VIANA, Claudio Murtiz. A organização da informação arquivística em arquivos de a...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-011",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE RESIDENTIAL ARCHITECTURE OF DENIS PEREZ...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-011",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"A STUDY OF HIS DESIGN STRATEGIES AND REFERENCES...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-012",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE COMPOSITIONAL GRID IN THE ESPLANADA BUILDING (1952)...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-012",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"AN ARCHITECTURAL READING OF A MODERN HERITAGE IN RIO GRANDE ...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-013",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 3,
+      "detail": "Ref muito longa (517 chars), possível concatenação: \"GURIAN, Eduardo Pereira. Marquise do Ibirapuera: suporte ao uso indeterminado. D...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-013",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 6,
+      "detail": "Ref muito longa (531 chars), possível concatenação: \"SANTOS, Dimas. Parque do Ibirapuera – Marquise: requalificação. Planta de distri...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-013",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 8,
+      "detail": "Ref muito longa (532 chars), possível concatenação: \"VASCONCELLOS, Juliano Caldas de. Concreto armado, arquitetura moderna, Escola Ca...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-013",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE IBIRAPUERA MARQUISE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-013",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"NOTES ON ITS RECENT RESTORATION...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-014",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 11,
+      "detail": "Ref muito longa (682 chars), possível concatenação: \"XAVIER, Alberto (org). Arquitetura Moderna Brasileira: Depoimento de uma Geraça...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-014",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 11,
+      "detail": "Possível não-referência: \"XAVIER, Alberto (org). Arquitetura Moderna Brasileira: Depoimento de uma Geraça...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-014",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"AUTHENTICITY AND PRESERVATION...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-014",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"ANALYSIS OF PATHOLOGIES AND DEFINITION OF CRITERIA FOR INTER...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-015",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 6,
+      "detail": "Ref muito longa (1346 chars), possível concatenação: \"DAVALLON, Jean. Le don du patrimoine: une approche communicationnelle de la patr...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-015",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"AUTHENTICITY, REWORKABILITY AND CONSERVATION OF MODERN ARCHI...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-015",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"REFLECTIONS IN THE FIESP CULTURAL CENTER, SÃO PAULO...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-016",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"EDVALDO PAIVA HOUSE BY EDGAR GRAEFF...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-017",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 5,
+      "detail": "Ref muito longa (586 chars), possível concatenação: \"HIILESMAA, Laura, et al. Heritage Education: Computational Design of the Virtual...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-017",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 10,
+      "detail": "Ref muito longa (736 chars), possível concatenação: \"OLIVEIRA, M. M. de. A Documentação como Ferramenta de Preservação da Memória: ca...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-017",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 12,
+      "detail": "Ref muito longa (544 chars), possível concatenação: \"VIZIOLI, Simone Helena Tanoue; ADAMI, Andrea; HIILESMAA, Laura; CARVALHO, Leonar...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-017",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 13,
+      "detail": "Ref muito longa (983 chars), possível concatenação: \"VIZIOLI, Simone Helena Tanoue; IPPOLITO, Alfonso; MARTINS, Gisele; PAZETI, Gabri...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-017",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 13,
+      "detail": "Possível não-referência: \"VIZIOLI, Simone Helena Tanoue; IPPOLITO, Alfonso; MARTINS, Gisele; PAZETI, Gabri...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-017",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"DOCUMENTATION OF MODERN ARCHITECTURAL HERITAGE IN THE STATE ...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-017",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE CASE OF THE JAÚ BUS TERMINAL...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-018",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THREE-DIMENSIONAL DOCUMENTATION AND ANALYSIS OF UNBUILT PROJ...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-018",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE CASE OF THE FACULTY OF LETTERS OF USP BY ARCHITECT CARLO...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-019",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 12,
+      "detail": "Ref muito longa (666 chars), possível concatenação: \"VERDE-ZEIN, R. La década ausente: Es preciso reconocer la arquitectura brasilera...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-019",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"BEYOND CONCRETE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-019",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE PRESERVATION OF INTERNAL ORDER AND LANDSCAPE IN THE UNBU...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A10",
+      "article_id": "sdsp10-020",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Backfill pendente: \"_____. Carta de Nara, 1994. Disponível em: https://www.patri...\"",
+      "suggestion": "Verificar extract_author() na ref anterior ou corrigir manualmente"
+    },
+    {
+      "check": "A10",
+      "article_id": "sdsp10-020",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 1,
+      "detail": "Backfill pendente: \"_____. Carta de Veneza, 1964. Disponível em: https://www.pat...\"",
+      "suggestion": "Verificar extract_author() na ref anterior ou corrigir manualmente"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-020",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE DESTINY OF PERMANENCE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-020",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"SHINOHARA´S HOUSE AND KUROKAWA´S CAPSULE IN LIGHT OF THE VEN...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-021",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 5,
+      "detail": "Ref muito longa (532 chars), possível concatenação: \"LEITE, Denivaldo Pereira. Inventário de arquitetura moderna no ABC: edifícios pú...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-021",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE DETAIL AS LEGACY...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-021",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"RINO LEVI’S DESIGN METHOD AND THE PERSISTENCE OF CONCEPT IN ...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-022",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Ref muito longa (613 chars), possível concatenação: \"AGÊNCIA BRASÍLIA. Seis pontos culturais de portas abertas no Plano Piloto nesta ...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-022",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 10,
+      "detail": "Ref muito longa (564 chars), possível concatenação: \"SILVA, Anna Paula da. Entre conceitos de documentação museológica e arte contemp...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-022",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 10,
+      "detail": "Possível não-referência: \"SILVA, Anna Paula da. Entre conceitos de documentação museológica e arte contemp...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-022",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE BUILDING AS COLLECTION...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-022",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"CONFLICTS BETWEEN ARCHITECTURAL DESIGN AND CONTEMPORARY MUSE...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-023",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 2,
+      "detail": "Ref muito longa (537 chars), possível concatenação: \"DI MAURO, F.; PELLICCIOTTA, M. Salvaguarda do acervo Hans Broos: primeiras ações...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-023",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 5,
+      "detail": "Ref muito longa (793 chars), possível concatenação: \"VÁZQUEZ RAMOS, F. G.; MARQUES, A. C. B. A. Reflexões sobre a casa Broos: o proce...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-023",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE CONTAINER AND THE CONTENT...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-023",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE SAFEGUARD OF HANS BROOS'S COLLECTION IMBALANCES BETWEEN ...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-024",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE INTERNAL MUSEUM OF LINA BO BARDI...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-024",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"ALLESTIMENTO AND POPULAR CULTURE AT SOLAR DO UNHÃO...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-025",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"JOAQUIM GUEDES' WINDOW FRAMES...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-026",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 11,
+      "detail": "Ref muito longa (717 chars), possível concatenação: \"MÁXIMO, Marco Aurélio da Silva; FERREIRA, Oscar Luís. Escola Parque 308 Sul em B...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-026",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"CICCILLO MATARAZZO PAVILION IN USE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-026",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"ACTIVE PRESERVATION, INFRASTRUCTURE AND ETHICAL RESPONSIBILI...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-027",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"REDRAWING AND THE PRESERVATION OF MODERN HERITAGE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-027",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"A CRITICAL DOCUMENTATION OF THE BRAZILIAN PRESS ASSOCIATION ...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-028",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"ELIO TOZZI RESIDENCE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-028",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE SHELTER IN PAYSAGE RESIDENCIA ELIO TOZZI: EL REFUGIO EN ...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A14",
+      "article_id": "sdsp10-029",
+      "field": "abstract",
+      "severity": "warning",
+      "auto_fixable": false,
+      "detail": "abstract: contém template de formulário (\"máximo de\")",
+      "suggestion": "Verificar e limpar o abstract"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-029",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"RESTORATION OF THE CULTURA ARTÍSTICA THEATER...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-029",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"INTERVENTIONS AND RECOVERY OF THE ORIGINAL ARCHITECTURAL CON...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-030",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"A MODERN MUSEUM IN RIBEIRÃO PRETO...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-030",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"RESEARCH IN THE ARCHIVE OF ARCHITECT DECIO TOZZI...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-031",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"MODERN ARCHITECTURE IN CACHOEIRA DO SUL...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-031",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"REGIONAL INTERPRETATIONS OF MODERN IDEALS IN THE “SOUTH OF T...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-032",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"MODERN ARCHITECTURE IN THE INTERIOR OF THE STATE OF SÃO PAUL...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-032",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE EXPERIENCE OF THE BARRETOS STATE VOCATIONAL GYMNASIUM”...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-033",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 13,
+      "detail": "Ref muito longa (654 chars), possível concatenação: \"SILVA, Jasmine Luiza Souza. A escola paulista e a função social da arquitetura: ...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-033",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"PAULISTA MODERN ARCHITECTURE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-033",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"SCHOOL ARCHITECTURE OF THE PLARENG OFFICE...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-034",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"BIBLIOTECA BRASILIANA GUITA E JOSÉ MINDLIN...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-035",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Ref muito longa (3270 chars), possível concatenação: \"BRASIL. Lei nº 12.189, de 12 de janeiro de 2010. Dispõe sobre a criação da Unive...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-035",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 4,
+      "detail": "Ref muito longa (742 chars), possível concatenação: \"GRAF, Hel. Fotografia do Instituto Central de Ciências – ICC. 2022. 1 fotografia...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-035",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 11,
+      "detail": "Ref muito longa (2240 chars), possível concatenação: \"SOUZA, Wanderley de. Niemeyer, entre Darcy e Brizola, na criação da Uenf. Jornal...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-035",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"FROM UNB TO UNILA...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-035",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"UNIVERSITY CAMPI DESIGN BY OSCAR NIEMEYER...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-036",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 15,
+      "detail": "Ref muito longa (521 chars), possível concatenação: \"ZEIN, Ruth. V. Arquitetura Brasileira, Escola Paulista e as casas de Paulo Mende...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-036",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 15,
+      "detail": "Possível não-referência: \"ZEIN, Ruth. V. Arquitetura Brasileira, Escola Paulista e as casas de Paulo Mende...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-036",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"ITANHAÉM, GUAPIAÇU AND TARABAY...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-036",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"FORMAL CONVERGENCES AND DESIGN DIALOGUES...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-037",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"BETWEEN THE FACTORY AND THE SQUARE, BETWEEN CONCRETE AND BRI...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-037",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"MODERN SPATIALITY IN THE MASTER PLAN OF THE TRAMONTINA AGRIC...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-038",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 9,
+      "detail": "Ref muito longa (896 chars), possível concatenação: \"SOUZA, Maria Luiza Zanatta de; TALAMINI, Josiane Patrícia; SOUTO, Ana Elisa Mora...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-038",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 9,
+      "detail": "Possível não-referência: \"SOUZA, Maria Luiza Zanatta de; TALAMINI, Josiane Patrícia; SOUTO, Ana Elisa Mora...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-038",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"FORM AND SYMBOLISM IN SÃO JOSÉ CHURCH...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-038",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"MODERN RELIGIOUS HERITAGE IN CACHOEIRA DO SUL...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-039",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"MONUMENTALITY AND INFRASTRUCTURE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-039",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"GROUND DESIGN IN THE CIVIC CENTERS OF SÃO PAULO AND SANTO AN...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-040",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 16,
+      "detail": "Ref muito longa (687 chars), possível concatenação: \"URIARTE, Urpi Montoya. O que é fazer etnografia para os antropólogos. Ponto Urbe...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-040",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"NAMING IS INTERPRETING...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-040",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"ABANDONMENT AND LOSS OF CHARACTER IN THE LITERATURE ON THE P...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-041",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Ref muito longa (664 chars), possível concatenação: \"BRASIL. Anteprojeto de Lei de Loteamento elaborado por Hely Lopes Meirelles. [19...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-041",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE LOST DRAFT BILL...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-041",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE LAND SUBDIVISION LAW PRIOR TO 1979...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A19",
+      "article_id": "sdsp10-042",
+      "field": "abstract_es",
+      "severity": "warning",
+      "auto_fixable": false,
+      "detail": "abstract_es: possível truncamento (termina com \"...yer y su ubicación destacada en Brasilia\")",
+      "suggestion": "Re-extrair do fontes/ via fix_validation_issues.py"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-042",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"JUSCELINO’S PURGATORY...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-042",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"NIEMEYER AND THE CONTEMPORARY POPULAR MOURNING IN THE MEMORI...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-043",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 8,
+      "detail": "Ref muito longa (642 chars), possível concatenação: \"KISHI, Sunao; OLIVEIRA, Luciana Monzillo de. De simulacro a simulado: o uso do c...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-043",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 11,
+      "detail": "Ref muito longa (548 chars), possível concatenação: \"SHIBAKI, Viviane Veiga. Avenida Paulista: da formação à consolidação de um ícone...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-043",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"TOWARDS A DOCUMENTATION OF CONCRETE MURALS IN BRAZILIAN MODE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-043",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE CASE OF PAULISTA AVENUE'S MURALS...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-044",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"LUIZ NUNES PAVILION...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-044",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"MODERN FOR 90 YEARS...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-045",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"PERMANENCE AND DE-CHARACTERIZATION OF THE MODERN LEGACY IN T...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-046",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Ref muito longa (564 chars), possível concatenação: \"CAMPINAS. Conselho de Defesa do Patrimônio Cultural de Campinas (CONDEPACC). Ata...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-046",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 5,
+      "detail": "Ref muito longa (649 chars), possível concatenação: \"ZEIN, R. A arquitetura da escola paulista brutalista 1953-1973. São Paulo: Annab...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-046",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 5,
+      "detail": "Possível não-referência: \"ZEIN, R. A arquitetura da escola paulista brutalista 1953-1973. São Paulo: Annab...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-046",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"DIGITAL RECONSTRUCTION OF THE CARLOS GOMES CULTURAL CENTER I...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-047",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 0,
+      "detail": "Ref muito longa (803 chars), possível concatenação: \"ALVIM, Angélica A. T. Benatti. Requalificação urbana. In: CARVALHO, Thereza Chri...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-047",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 1,
+      "detail": "Ref muito longa (668 chars), possível concatenação: \"CARRIÓN, Fernando. El centro histórico como proyecto y objeto de deseo. EURE, Sa...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-047",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 3,
+      "detail": "Ref muito longa (2578 chars), possível concatenação: \"MOURA, Dulce et al. A revitalização urbana: contributos para a definição de um c...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-047",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 4,
+      "detail": "Ref muito longa (1031 chars), possível concatenação: \"VARGAS, Heliana Comin. Reabilitação de áreas urbanas centrais. São Paulo: Manole...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-047",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 4,
+      "detail": "Possível não-referência: \"VARGAS, Heliana Comin. Reabilitação de áreas urbanas centrais. São Paulo: Manole...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-047",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"RETROFIT AND URBAN RENEWAL IN THE REPÚBLICA DISTRICT...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-047",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"AN ANALYSIS OF THE RENATA SAMPAIO MOREIRA BUILDING BETWEEN S...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-048",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"TIETÊ BUS TERMINAL...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-048",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"CONTINUITIES AND TRANSFORMATIONS OF MODERN INFRASTRUCTURE IN...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-049",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 2,
+      "detail": "Ref muito longa (927 chars), possível concatenação: \"BINIACONSKI, Samuel. Oscar Niemeyer en persona. Espacio, Escuela de Arquitectura...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-049",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 4,
+      "detail": "Ref muito longa (837 chars), possível concatenação: \"GÓMEZ, Herculano. El estadio Municipal de Rio de Janeiro. Arquitectura, Colegio ...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-049",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 6,
+      "detail": "Ref muito longa (582 chars), possível concatenação: \"PEÑATE DIAZ, Florencia. La revista Espacio, testigo de una época. Arquitectura y...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-049",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"BRAZILIAN MODERN ARCHITECTURE AND ITS DISSEMINATION IN CUBAN...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-050",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"FICTION FILM AS ARCHITECTURAL DOCUMENTATION...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-050",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"THE EXPLORATION OF THE FILMIC IMAGE AS A REPRESENTATION OF T...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-051",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 5,
+      "detail": "Ref muito longa (743 chars), possível concatenação: \"OLIVEIRA, Abrahão de. Parque Ibirapuera teve estátua de Niemeyer que desabou pou...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-051",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 6,
+      "detail": "Ref muito longa (808 chars), possível concatenação: \"SANTOS, Cecília Rodrigues dos. Fantasia Brasileira – o balé do IV Centenário. Sã...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-051",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 6,
+      "detail": "Possível não-referência: \"SANTOS, Cecília Rodrigues dos. Fantasia Brasileira – o balé do IV Centenário. Sã...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-051",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE MONUMENT THAT TURNED INTO CANDY...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-051",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"AFFECTIVE MEMORY, FAILURE AND PERMANENCE IN THE 4TH CENTENAR...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-052",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 8,
+      "detail": "Ref muito longa (688 chars), possível concatenação: \"MATZENBACHER, Carila Spengler. Arquitetura teat(r)al urbaní-stica: transformação...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A12",
+      "article_id": "sdsp10-052",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 8,
+      "detail": "Possível não-referência: \"MATZENBACHER, Carila Spengler. Arquitetura teat(r)al urbaní-stica: transformação...\"",
+      "suggestion": "Verificar e remover se não for referência bibliográfica"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-052",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"TEATRO OFICINA AND THE COLLECTIVE DIMENSION OF HERITAGE...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-052",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"MEMORY, USE, AND SOCIAL PARTICIPATION...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-053",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"THE “SUGESTÕES – ARCHITECTURE AND INTERIOR DESIGN” ALBUMS...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-053",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"ARCHITECTURAL PRODUCTION AND DISSEMINATION IN THE MID-TWENTI...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-054",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"PARTICIPATION AND REQUALIFICATION...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-054",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"ACTIVITIES OF THE SALVE RAINHA COLLECTIVE IN TERESINA-PI (20...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-055",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"PAULISTA HERITAGE IN SOROCABA...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-055",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"A DOCUMENTAL INVENTORY BASED ON DOCOMOMO SP RECORDS APPLIED ...\"",
+      "suggestion": "Converter para lowercase"
+    },
+    {
+      "check": "A11",
+      "article_id": "sdsp10-056",
+      "field": "references_",
+      "severity": "warning",
+      "auto_fixable": false,
+      "ref_index": 6,
+      "detail": "Ref muito longa (763 chars), possível concatenação: \"ZICMAN, Renée Barata. História através da imprensa: algumas considerações metodo...\"",
+      "suggestion": "Verificar e separar se necessário"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-056",
+      "field": "title_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "title_en em ALL CAPS: \"TRIBUNE OF THE MODERN...\"",
+      "suggestion": "Converter para Title Case"
+    },
+    {
+      "check": "A34",
+      "article_id": "sdsp10-056",
+      "field": "subtitle_en",
+      "severity": "info",
+      "auto_fixable": false,
+      "detail": "subtitle_en em ALL CAPS: \"PRESS AND COLLECTIVE MEMORY AROUND MODERN ARCHITECTURE IN CO...\"",
+      "suggestion": "Converter para lowercase"
+    }
+  ],
+  "category_b_candidates": [
+    {
+      "article_id": "sdsp10-001",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (633 chars), possível concatenação: \"FERRARI, Camila. Projetos de habitação popular como projetos de cidade moderna: ...\""
+    },
+    {
+      "article_id": "sdsp10-002",
+      "checks_flagged": [
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (765 chars), possível concatenação: \"LUCATELLI, L.; ALMEIDA, M. F. Preservação do patrimônio moderno, os conselhos mu...\""
+    },
+    {
+      "article_id": "sdsp10-004",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (1169 chars), possível concatenação: \"RAFFAINI, Patrícia Tavares. Esculpindo a cultura na forma Brasil: o Departamento...\""
+    },
+    {
+      "article_id": "sdsp10-006",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (844 chars), possível concatenação: \"SECRETARIA DA EDUCAÇÃO DO ESTADO DE SÃO PAULO (SEDUC-SP). A Secretaria. São Paul...\""
+    },
+    {
+      "article_id": "sdsp10-009",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A11",
+        "A34"
+      ],
+      "reason": "Ref muito longa (1223 chars), possível concatenação: \"ABNT. Organização e digitização da informação sobre edifícios e obras de engenha...\""
+    },
+    {
+      "article_id": "sdsp10-011",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (655 chars), possível concatenação: \"CAMARGO, Mônica Junqueira de. Residências modernas: Patrimônio ameaçado. In: Ana...\""
+    },
+    {
+      "article_id": "sdsp10-013",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (517 chars), possível concatenação: \"GURIAN, Eduardo Pereira. Marquise do Ibirapuera: suporte ao uso indeterminado. D...\""
+    },
+    {
+      "article_id": "sdsp10-014",
+      "checks_flagged": [
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (682 chars), possível concatenação: \"XAVIER, Alberto (org). Arquitetura Moderna Brasileira: Depoimento de uma Geraça...\""
+    },
+    {
+      "article_id": "sdsp10-015",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (1346 chars), possível concatenação: \"DAVALLON, Jean. Le don du patrimoine: une approche communicationnelle de la patr...\""
+    },
+    {
+      "article_id": "sdsp10-017",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A11",
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (586 chars), possível concatenação: \"HIILESMAA, Laura, et al. Heritage Education: Computational Design of the Virtual...\""
+    },
+    {
+      "article_id": "sdsp10-019",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (666 chars), possível concatenação: \"VERDE-ZEIN, R. La década ausente: Es preciso reconocer la arquitectura brasilera...\""
+    },
+    {
+      "article_id": "sdsp10-021",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (532 chars), possível concatenação: \"LEITE, Denivaldo Pereira. Inventário de arquitetura moderna no ABC: edifícios pú...\""
+    },
+    {
+      "article_id": "sdsp10-022",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (613 chars), possível concatenação: \"AGÊNCIA BRASÍLIA. Seis pontos culturais de portas abertas no Plano Piloto nesta ...\""
+    },
+    {
+      "article_id": "sdsp10-023",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (537 chars), possível concatenação: \"DI MAURO, F.; PELLICCIOTTA, M. Salvaguarda do acervo Hans Broos: primeiras ações...\""
+    },
+    {
+      "article_id": "sdsp10-026",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (717 chars), possível concatenação: \"MÁXIMO, Marco Aurélio da Silva; FERREIRA, Oscar Luís. Escola Parque 308 Sul em B...\""
+    },
+    {
+      "article_id": "sdsp10-029",
+      "checks_flagged": [
+        "A14",
+        "A34",
+        "A34"
+      ],
+      "reason": "abstract: contém template de formulário (\"máximo de\")"
+    },
+    {
+      "article_id": "sdsp10-033",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (654 chars), possível concatenação: \"SILVA, Jasmine Luiza Souza. A escola paulista e a função social da arquitetura: ...\""
+    },
+    {
+      "article_id": "sdsp10-035",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (3270 chars), possível concatenação: \"BRASIL. Lei nº 12.189, de 12 de janeiro de 2010. Dispõe sobre a criação da Unive...\""
+    },
+    {
+      "article_id": "sdsp10-036",
+      "checks_flagged": [
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (521 chars), possível concatenação: \"ZEIN, Ruth. V. Arquitetura Brasileira, Escola Paulista e as casas de Paulo Mende...\""
+    },
+    {
+      "article_id": "sdsp10-038",
+      "checks_flagged": [
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (896 chars), possível concatenação: \"SOUZA, Maria Luiza Zanatta de; TALAMINI, Josiane Patrícia; SOUTO, Ana Elisa Mora...\""
+    },
+    {
+      "article_id": "sdsp10-040",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (687 chars), possível concatenação: \"URIARTE, Urpi Montoya. O que é fazer etnografia para os antropólogos. Ponto Urbe...\""
+    },
+    {
+      "article_id": "sdsp10-041",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (664 chars), possível concatenação: \"BRASIL. Anteprojeto de Lei de Loteamento elaborado por Hely Lopes Meirelles. [19...\""
+    },
+    {
+      "article_id": "sdsp10-043",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (642 chars), possível concatenação: \"KISHI, Sunao; OLIVEIRA, Luciana Monzillo de. De simulacro a simulado: o uso do c...\""
+    },
+    {
+      "article_id": "sdsp10-046",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A12",
+        "A34"
+      ],
+      "reason": "Ref muito longa (564 chars), possível concatenação: \"CAMPINAS. Conselho de Defesa do Patrimônio Cultural de Campinas (CONDEPACC). Ata...\""
+    },
+    {
+      "article_id": "sdsp10-047",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A11",
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (803 chars), possível concatenação: \"ALVIM, Angélica A. T. Benatti. Requalificação urbana. In: CARVALHO, Thereza Chri...\""
+    },
+    {
+      "article_id": "sdsp10-049",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A11",
+        "A34"
+      ],
+      "reason": "Ref muito longa (927 chars), possível concatenação: \"BINIACONSKI, Samuel. Oscar Niemeyer en persona. Espacio, Escuela de Arquitectura...\""
+    },
+    {
+      "article_id": "sdsp10-051",
+      "checks_flagged": [
+        "A11",
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (743 chars), possível concatenação: \"OLIVEIRA, Abrahão de. Parque Ibirapuera teve estátua de Niemeyer que desabou pou...\""
+    },
+    {
+      "article_id": "sdsp10-052",
+      "checks_flagged": [
+        "A11",
+        "A12",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (688 chars), possível concatenação: \"MATZENBACHER, Carila Spengler. Arquitetura teat(r)al urbaní-stica: transformação...\""
+    },
+    {
+      "article_id": "sdsp10-056",
+      "checks_flagged": [
+        "A11",
+        "A34",
+        "A34"
+      ],
+      "reason": "Ref muito longa (763 chars), possível concatenação: \"ZICMAN, Renée Barata. História através da imprensa: algumas considerações metodo...\""
+    }
+  ]
+}
