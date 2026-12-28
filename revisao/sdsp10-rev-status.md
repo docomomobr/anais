@@ -27,20 +27,23 @@
 - ✅ Fase 3 — YAML/mapeamento: `regionais/se/sdsp10.yaml` (56 artigos) e `mapeamento-fontes.tsv`
 - ✅ Fase 7.1 — Importação incremental `--incremental --only sdsp10`: 56 artigos, 106 vínculos de autor; 4 seções (eixos); autores/ORCIDs/variantes preservados
 - ✅ 7.1b/7.2 — `seed_authors.py` (43 nomes novos), `seed_titles.py --apply` (41), `normalizar_maiusculas.py --slug sdsp10` (56/56 alterados), `dict/dump_db.py`
-- ✅ 7.3 — `clean_references.py` (2 artigos; 688 → 691 refs), `check_quality.py --fix` (2 corrigidos), `fix_validation_issues.py --loop` (sem correções adicionais)
+- ✅ 1.1b — `normalizar_titulos_en.py --slug sdsp10`: 56/56 títulos EN normalizados (A34 resolvido)
+- ✅ 1.2a/1.2b/1.2b+ — `clean_references.py`, `fix_validation_issues.py --sweep-refs` (42 artigos alterados; 39 lixo, 29 refs split, 6 não-refs removidas, 1 fragmento juntado, 1 duplicata), re-`clean_references.py`
+- ✅ 1.3 — keywords limpas na geração (`construir_sdsp10.py` separa por ponto/vírgula); `fix_validation_issues --clean-keywords` não é mais necessário
+- ✅ 1.5 — `validate_metadata.py --slug sdsp10`: 25 alertas remanescentes (abaixo)
+- ✅ 7.3 — `check_quality.py --fix` (2 corrigidos), `fix_validation_issues.py --loop` (sem correções adicionais)
 - ✅ 7.7/7.8 — `export_db_to_yaml.py --slug sdsp10`; `dump_anais_db.py` (`anais.sql`); `gerar_runner.py sdsp10`
 - ⏳ Revisão automática (pipeline_revisao Fases 0–2) — PENDENTE
 - ⏳ Revisão humana — PENDENTE
 - ⏳ Publicação (`SEMINARS`, `numeros_acervo.py --write`, release dataset) — PENDENTE
 
-### Validação (168 alertas em 55 artigos)
+### Validação (25 alertas em 19 artigos)
 
-- A34 `title_en` qualidade — 103 (ALL CAPS do docx)
-- A11 ref longa (concat?) — 50
-- A12 não-ref em refs — 11
-- A10 backfill pendente — 2
-- A14 abstract contaminado — 1
-- A19 abstract truncado? — 1
+- A11 ref longa (concat?) — 21 (revisão LLM/humana; a maioria parece ref longa legítima)
+- A10 backfill pendente — 2 (sdsp10-020, `_____` nas duas primeiras refs; fonte traz assim)
+- A14 abstract contaminado — 1 (sdsp10-029: falso positivo — “ao máximo de componentes”)
+- A19 abstract truncado? — 1 (sdsp10-042: o docx termina em “Brasilia”, sem ponto; igual à fonte)
+- A34, A12 e demais: resolvidos na varredura automática (`title_en` normalizado; A12 = 0).
 
 ### Pendências de decisão/registro
 
