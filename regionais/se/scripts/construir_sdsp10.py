@@ -319,6 +319,41 @@ def load_docx(path):
     return items
 
 
+def extract_references(items):
+    """Extrai referências respeitando um parágrafo por referência do docx.
+
+    O extrator genérico de `extrair_metadados_doc` junta referências
+    subsequentes quando o início não parece ABNT; aqui cada parágrafo após
+    "Referências" é uma referência, salvo continuações óbvias (p., v.,
+    Disponível, Acesso, DOI etc.).
+    """
+    refs = []
+    start = None
+    for i, it in enumerate(items):
+        t = it['clean'].strip()
+        if re.match(r'^(?:REFERÊNCIAS|Referências|REFERENCIAS|Referencias|'
+                    r'REFERÊNCIAS\s+BIBLIOGRÁFICAS|Referências\s+[Bb]ibliográficas|'
+                    r'BIBLIOGRAFIA|Bibliografia|REFERENCES|References|'
+                    r'BIBLIOGRAPHIC\s+REFERENCES)\s*[:\.]?\s*$', t, re.I):
+            start = i
+    if start is None:
+        return None
+    cont = re.compile(r'^(?:Dispon[ií]vel|Acesso|In:|DOI\b|ISBN\b|ISSN\b|'
+                      r'p\.|p\s|v\.|n\.|vol\.|http\b|www\.|[a-záéíóúâêôãõç]|'
+                      r'\d)')
+    for it in items[start + 1:]:
+        t = it['clean'].strip()
+        if not t:
+            continue
+        if refs and (cont.match(t) or len(t) < 18):
+            refs[-1] = (refs[-1] + ' ' + t).strip()
+        else:
+            refs.append(t)
+    # ultrapassagens de segurança: remover eventuais restos de cabeçalho
+    refs = [r.strip() for r in refs if len(r.strip()) > 5]
+    return refs or None
+
+
 def parse_article(path, art_id, db_authors):
     items = load_docx(path)
     paras = [x['clean'] for x in items]
@@ -373,6 +408,7 @@ def parse_article(path, art_id, db_authors):
     authors = parse_authors(author_paras, db_authors)
     pages, pages_count = parse_pages(path)
     meta = extract_metadata(paras)
+    meta['references'] = extract_references(items)
     for k in ('keywords', 'keywords_en', 'keywords_es'):
         meta[k] = split_keywords(meta.get(k))
     art = OrderedDict([

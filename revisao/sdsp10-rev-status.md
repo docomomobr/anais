@@ -33,17 +33,17 @@
 - ✅ 1.5 — `validate_metadata.py --slug sdsp10`: 25 alertas remanescentes (abaixo)
 - ✅ 7.3 — `check_quality.py --fix` (2 corrigidos), `fix_validation_issues.py --loop` (sem correções adicionais)
 - ✅ 7.7/7.8 — `export_db_to_yaml.py --slug sdsp10`; `dump_anais_db.py` (`anais.sql`); `gerar_runner.py sdsp10`
-- ⏳ Revisão automática (pipeline_revisao Fases 0–2) — PENDENTE
+- ✅ Fase 1–2 — revisão automática e HTML de revisão (`revisao/revisao-sdsp10.html`); 5 alertas restantes são fonte/falso positivo
 - ⏳ Revisão humana — PENDENTE
 - ⏳ Publicação (`SEMINARS`, `numeros_acervo.py --write`, release dataset) — PENDENTE
 
-### Validação (25 alertas em 19 artigos)
+### Validação final (5 alertas em 4 artigos — revisão LLM feita)
 
-- A11 ref longa (concat?) — 21 (revisão LLM/humana; a maioria parece ref longa legítima)
 - A10 backfill pendente — 2 (sdsp10-020, `_____` nas duas primeiras refs; fonte traz assim)
+- A11 ref longa (concat?) — 1 (sdsp10-017: referência de congresso longa, legítima)
 - A14 abstract contaminado — 1 (sdsp10-029: falso positivo — “ao máximo de componentes”)
-- A19 abstract truncado? — 1 (sdsp10-042: o docx termina em “Brasilia”, sem ponto; igual à fonte)
-- A34, A12 e demais: resolvidos na varredura automática (`title_en` normalizado; A12 = 0).
+- A19 abstract truncado? — 1 (sdsp10-042: o docx/fonte termina em “Brasilia”, sem ponto)
+- A12, A28 e A34: 0; revisão dos 5 alertas restantes considerou todos fonte/falso positivo.
 
 ### Pendências de decisão/registro
 

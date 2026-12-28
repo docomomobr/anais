@@ -17,96 +17,6 @@
   "issues": [
     {
       "check": "A11",
-      "article_id": "sdsp10-001",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 12,
-      "detail": "Ref muito longa (1299 chars), possível concatenação: \"RIEGL, Alois. O culto moderno dos monumentos: a sua essência e a sua génese. Tra...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-004",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 9,
-      "detail": "Ref muito longa (1169 chars), possível concatenação: \"RAFFAINI, Patrícia Tavares. Esculpindo a cultura na forma Brasil: o Departamento...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-006",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 0,
-      "detail": "Ref muito longa (512 chars), possível concatenação: \"SECRETARIA DA EDUCAÇÃO DO ESTADO DE SÃO PAULO (SEDUC-SP). A Secretaria. São Paul...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-009",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 0,
-      "detail": "Ref muito longa (1223 chars), possível concatenação: \"ABNT. Organização e digitização da informação sobre edifícios e obras de engenha...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-009",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 9,
-      "detail": "Ref muito longa (1002 chars), possível concatenação: \"FREIRE, G; VIEIRA, M; MESQUITA, E. HBIM protocol for supporting the management a...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-009",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 19,
-      "detail": "Ref muito longa (585 chars), possível concatenação: \"PINTI, Lidia; CODINHOTO, Ricardo; BONELLI, Serena. A Review of Building Informat...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-013",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 3,
-      "detail": "Ref muito longa (517 chars), possível concatenação: \"GURIAN, Eduardo Pereira. Marquise do Ibirapuera: suporte ao uso indeterminado. D...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-013",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 6,
-      "detail": "Ref muito longa (531 chars), possível concatenação: \"SANTOS, Dimas. Parque do Ibirapuera – Marquise: requalificação. Planta de distri...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-015",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 6,
-      "detail": "Ref muito longa (1346 chars), possível concatenação: \"DAVALLON, Jean. Le don du patrimoine: une approche communicationnelle de la patr...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
       "article_id": "sdsp10-017",
       "field": "references_",
       "severity": "warning",
@@ -136,36 +46,6 @@
       "suggestion": "Verificar extract_author() na ref anterior ou corrigir manualmente"
     },
     {
-      "check": "A11",
-      "article_id": "sdsp10-021",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 6,
-      "detail": "Ref muito longa (532 chars), possível concatenação: \"LEITE, Denivaldo Pereira. Inventário de arquitetura moderna no ABC: edifícios pú...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-022",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 0,
-      "detail": "Ref muito longa (613 chars), possível concatenação: \"AGÊNCIA BRASÍLIA. Seis pontos culturais de portas abertas no Plano Piloto nesta ...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-023",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 2,
-      "detail": "Ref muito longa (537 chars), possível concatenação: \"DI MAURO, F.; PELLICCIOTTA, M. Salvaguarda do acervo Hans Broos: primeiras ações...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
       "check": "A14",
       "article_id": "sdsp10-029",
       "field": "abstract",
@@ -175,36 +55,6 @@
       "suggestion": "Verificar e limpar o abstract"
     },
     {
-      "check": "A11",
-      "article_id": "sdsp10-035",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 0,
-      "detail": "Ref muito longa (3270 chars), possível concatenação: \"BRASIL. Lei nº 12.189, de 12 de janeiro de 2010. Dispõe sobre a criação da Unive...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-035",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 4,
-      "detail": "Ref muito longa (742 chars), possível concatenação: \"GRAF, Hel. Fotografia do Instituto Central de Ciências – ICC. 2022. 1 fotografia...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-041",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 0,
-      "detail": "Ref muito longa (664 chars), possível concatenação: \"BRASIL. Anteprojeto de Lei de Loteamento elaborado por Hely Lopes Meirelles. [19...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
       "check": "A19",
       "article_id": "sdsp10-042",
       "field": "abstract_es",
@@ -212,104 +62,9 @@
       "auto_fixable": false,
       "detail": "abstract_es: possível truncamento (termina com \"...yer y su ubicación destacada en Brasilia\")",
       "suggestion": "Re-extrair do fontes/ via fix_validation_issues.py"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-043",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 9,
-      "detail": "Ref muito longa (642 chars), possível concatenação: \"KISHI, Sunao; OLIVEIRA, Luciana Monzillo de. De simulacro a simulado: o uso do c...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-043",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 12,
-      "detail": "Ref muito longa (548 chars), possível concatenação: \"SHIBAKI, Viviane Veiga. Avenida Paulista: da formação à consolidação de um ícone...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-046",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 0,
-      "detail": "Ref muito longa (564 chars), possível concatenação: \"CAMPINAS. Conselho de Defesa do Patrimônio Cultural de Campinas (CONDEPACC). Ata...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-047",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 0,
-      "detail": "Ref muito longa (803 chars), possível concatenação: \"ALVIM, Angélica A. T. Benatti. Requalificação urbana. In: CARVALHO, Thereza Chri...\"",
-      "suggestion": "Verificar e separar se necessário"
-    },
-    {
-      "check": "A11",
-      "article_id": "sdsp10-051",
-      "field": "references_",
-      "severity": "warning",
-      "auto_fixable": false,
-      "ref_index": 5,
-      "detail": "Ref muito longa (743 chars), possível concatenação: \"OLIVEIRA, Abrahão de. Parque Ibirapuera teve estátua de Niemeyer que desabou pou...\"",
-      "suggestion": "Verificar e separar se necessário"
     }
   ],
   "category_b_candidates": [
-    {
-      "article_id": "sdsp10-001",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (1299 chars), possível concatenação: \"RIEGL, Alois. O culto moderno dos monumentos: a sua essência e a sua génese. Tra...\""
-    },
-    {
-      "article_id": "sdsp10-004",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (1169 chars), possível concatenação: \"RAFFAINI, Patrícia Tavares. Esculpindo a cultura na forma Brasil: o Departamento...\""
-    },
-    {
-      "article_id": "sdsp10-006",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (512 chars), possível concatenação: \"SECRETARIA DA EDUCAÇÃO DO ESTADO DE SÃO PAULO (SEDUC-SP). A Secretaria. São Paul...\""
-    },
-    {
-      "article_id": "sdsp10-009",
-      "checks_flagged": [
-        "A11",
-        "A11",
-        "A11"
-      ],
-      "reason": "Ref muito longa (1223 chars), possível concatenação: \"ABNT. Organização e digitização da informação sobre edifícios e obras de engenha...\""
-    },
-    {
-      "article_id": "sdsp10-013",
-      "checks_flagged": [
-        "A11",
-        "A11"
-      ],
-      "reason": "Ref muito longa (517 chars), possível concatenação: \"GURIAN, Eduardo Pereira. Marquise do Ibirapuera: suporte ao uso indeterminado. D...\""
-    },
-    {
-      "article_id": "sdsp10-015",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (1346 chars), possível concatenação: \"DAVALLON, Jean. Le don du patrimoine: une approche communicationnelle de la patr...\""
-    },
     {
       "article_id": "sdsp10-017",
       "checks_flagged": [
@@ -318,76 +73,11 @@
       "reason": "Ref muito longa (586 chars), possível concatenação: \"HIILESMAA, Laura, et al. Heritage Education: Computational Design of the Virtual...\""
     },
     {
-      "article_id": "sdsp10-021",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (532 chars), possível concatenação: \"LEITE, Denivaldo Pereira. Inventário de arquitetura moderna no ABC: edifícios pú...\""
-    },
-    {
-      "article_id": "sdsp10-022",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (613 chars), possível concatenação: \"AGÊNCIA BRASÍLIA. Seis pontos culturais de portas abertas no Plano Piloto nesta ...\""
-    },
-    {
-      "article_id": "sdsp10-023",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (537 chars), possível concatenação: \"DI MAURO, F.; PELLICCIOTTA, M. Salvaguarda do acervo Hans Broos: primeiras ações...\""
-    },
-    {
       "article_id": "sdsp10-029",
       "checks_flagged": [
         "A14"
       ],
       "reason": "abstract: contém template de formulário (\"máximo de\")"
-    },
-    {
-      "article_id": "sdsp10-035",
-      "checks_flagged": [
-        "A11",
-        "A11"
-      ],
-      "reason": "Ref muito longa (3270 chars), possível concatenação: \"BRASIL. Lei nº 12.189, de 12 de janeiro de 2010. Dispõe sobre a criação da Unive...\""
-    },
-    {
-      "article_id": "sdsp10-041",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (664 chars), possível concatenação: \"BRASIL. Anteprojeto de Lei de Loteamento elaborado por Hely Lopes Meirelles. [19...\""
-    },
-    {
-      "article_id": "sdsp10-043",
-      "checks_flagged": [
-        "A11",
-        "A11"
-      ],
-      "reason": "Ref muito longa (642 chars), possível concatenação: \"KISHI, Sunao; OLIVEIRA, Luciana Monzillo de. De simulacro a simulado: o uso do c...\""
-    },
-    {
-      "article_id": "sdsp10-046",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (564 chars), possível concatenação: \"CAMPINAS. Conselho de Defesa do Patrimônio Cultural de Campinas (CONDEPACC). Ata...\""
-    },
-    {
-      "article_id": "sdsp10-047",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (803 chars), possível concatenação: \"ALVIM, Angélica A. T. Benatti. Requalificação urbana. In: CARVALHO, Thereza Chri...\""
-    },
-    {
-      "article_id": "sdsp10-051",
-      "checks_flagged": [
-        "A11"
-      ],
-      "reason": "Ref muito longa (743 chars), possível concatenação: \"OLIVEIRA, Abrahão de. Parque Ibirapuera teve estátua de Niemeyer que desabou pou...\""
     }
   ]
 }
